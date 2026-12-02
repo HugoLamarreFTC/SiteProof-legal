@@ -95,10 +95,10 @@
     <!-- ============================================================ -->
     <div id="en">
     <h2 style="font-size: 1.4em; color: #2563eb;">English</h2>
-    <p class="effective-date"><strong>Last updated:</strong> November 2026</p>
+    <p class="effective-date"><strong>Last updated:</strong> December 2026</p>
 
     <p>
-      SiteProof ("the app") is designed to respect your privacy.
+      SiteProof ("the app"), for iPhone, iPad, and Android, is designed to respect your privacy.
       This Privacy Policy explains what information is collected and how it is used.
     </p>
 
@@ -132,10 +132,17 @@
       The app does not operate any backend servers or remote databases.
     </p>
     <p>
-      The one exception is the cryptographic signing key described in Section 7:
-      if you use iCloud Keychain, iOS also keeps a copy of that key there.
-      iCloud Keychain is Apple's service, tied to your own Apple Account and
-      end-to-end encrypted. We have no access to it.
+      There are two exceptions, both kept by Apple or Google under your own account, never by us.
+      On iPhone and iPad, if you use iCloud Keychain, iOS also keeps a copy there of the
+      cryptographic signing key described in Section 7. iCloud Keychain is Apple's service,
+      tied to your own Apple Account and end-to-end encrypted. We have no access to it.
+    </p>
+    <p>
+      On Android, if your device's backup is on, Google's backup service keeps a copy of the
+      app's settings in your Google Account, including the company details you enter
+      (name, phone, email, website, and your report's back page). Your photos, video clips,
+      jobs, logo, and signatures are left out of that backup, and the signing key never leaves
+      the device. We have no access to that backup either.
     </p>
 
     <h2>4. Analytics &amp; Crash Reporting</h2>
@@ -149,12 +156,12 @@
       <li>App-usage and feature-interaction events (for example, that a report was exported)</li>
       <li>Crash logs and error diagnostics</li>
       <li>General device and software information (device model, operating-system version, app version, language, and region)</li>
-      <li>Randomly generated identifiers: the Firebase app-instance identifier, an identifier SiteProof creates on first launch to follow app usage across sessions, and the Identifier for Vendor (IDFV)</li>
+      <li>Randomly generated identifiers: the Firebase app-instance identifier, an identifier SiteProof creates on first launch to follow app usage across sessions, and, on iPhone and iPad, the Identifier for Vendor (IDFV)</li>
     </ul>
     <p>
       We <strong>never</strong> collect your photos, job details, notes, client information, signatures,
       or precise location through analytics. This data is used only to improve the app and is
-      <strong>not</strong> used for advertising; we do not collect the advertising identifier (IDFA).
+      <strong>not</strong> used for advertising; we do not collect the advertising identifier (the IDFA on iPhone and iPad, or the advertising ID on Android).
     </p>
     <p><strong>Your control over analytics and crash reporting:</strong></p>
     <ul>
@@ -177,9 +184,10 @@
       <li>Automatically populate addresses</li>
     </ul>
     <p>
-      To turn a location into a street address, SiteProof sends the coordinates to Apple's
-      geocoding service, which is part of iOS; Apple's handling of that request is covered by
-      Apple's privacy policy. SiteProof does not otherwise transmit or store your location
+      To turn a location into a street address, SiteProof sends the coordinates to the
+      geocoding service built into your device: on iPhone and iPad, Apple's, which is part of iOS;
+      on Android, the one your device provides, usually Google's. That company's handling of the
+      request is covered by its own privacy policy. SiteProof does not otherwise transmit or store your location
       outside your device, and location is never included in analytics.
       You can turn location tagging off in the app (<strong>Settings &rarr; Auto-GPS Tagging</strong>)
       or disable location access at any time in your device settings.
@@ -193,10 +201,10 @@
       <li>Capture before and after photos and record video clips</li>
       <li>Record sound with your video clips &mdash; the microphone is used only while you record a clip, and you can record without sound or decline microphone access</li>
       <li>Import photos and videos you choose, such as a before or after photo, a video clip, a report cover photo, or your company logo &mdash; the system photo picker shares only the items you select</li>
-      <li>Save generated images and videos to your photo library (this only needs permission to add photos)</li>
+      <li>Save generated images and videos to your photo library (on iPhone and iPad this only needs permission to add photos; on Android, only versions 8 and 9 ask for storage access, and only when you save)</li>
     </ul>
     <p>
-      PDF reports and evidence packages are saved to the Files app or shared only when you choose.
+      PDF reports and evidence packages are saved (to the Files app on iPhone and iPad, or to a folder you pick on Android) or shared only when you choose.
       All photos, videos, and recordings remain on your device unless you choose to share them.
     </p>
 
@@ -206,7 +214,7 @@
     </p>
     <ul>
       <li>Photos and video clips are processed using cryptographic hash functions (SHA-256) to generate tamper-evident fingerprints</li>
-      <li>HMAC signatures are created using a key generated on your device and stored securely in the iOS Keychain</li>
+      <li>HMAC signatures are created using a key generated on your device and stored securely in the iOS Keychain on iPhone and iPad, or in the Android Keystore on Android</li>
       <li>A client sign-off seals the fingerprints of every photo and video clip in the job</li>
       <li>All verification data is stored locally on your device</li>
     </ul>
@@ -215,13 +223,14 @@
       to any service of ours. If you use iCloud Keychain, iOS also keeps a copy of the key there,
       so that signatures made on one device can still be checked after you move to a new one.
       That copy is end-to-end encrypted by Apple and available only to devices signed in to your
-      Apple Account.
+      Apple Account. On Android, the key never leaves the device: it is not copied to any
+      cloud service or backup.
     </p>
 
     <h2>8. In-App Purchases</h2>
     <p>
       SiteProof offers a one-time purchase to unlock Pro features.
-      Payments are processed securely by Apple via the App Store.
+      Payments are processed securely by Apple via the App Store on iPhone and iPad, and by Google via Google Play on Android.
       SiteProof does not have access to your payment information.
     </p>
 
@@ -230,7 +239,7 @@
       SiteProof does not sell your data. Apart from the analytics and crash-reporting
       data described in Section 4 (processed by Google to help us improve the app), SiteProof does
       not transmit your data to third parties. Your content is only shared when you explicitly
-      choose to export or send files (e.g., via email, AirDrop, or other apps).
+      choose to export or send files (e.g., via email, AirDrop, Quick Share, or other apps).
     </p>
 
     <h2>10. Data Deletion</h2>
@@ -243,10 +252,12 @@
     </ul>
     <p>
       Deleting the app removes the photos, jobs, and other data it stores on your device.
-      iOS may keep the app's cryptographic signing key in the Keychain after the app is deleted;
+      On iPhone and iPad, iOS may keep the app's cryptographic signing key in the Keychain after the app is deleted;
       the key contains no personal information, is never sent to us, and is used again if
       you reinstall SiteProof. If you use iCloud Keychain, a copy of the key is kept there as
-      well (Section 7).
+      well (Section 7). On Android, removing the app also deletes its signing key; a copy of
+      the app's settings may remain in your Google Account's backup (Section 3), which you can
+      manage in your device's backup settings.
     </p>
     <p>
       Analytics and crash data that has already been sent (Section 4) is kept by Google under
@@ -325,10 +336,10 @@
     <!-- ============================================================ -->
     <div id="fr">
     <h2 style="font-size: 1.4em; color: #2563eb;">Fran&ccedil;ais</h2>
-    <p class="effective-date"><strong>Derni&egrave;re mise &agrave; jour :</strong> Novembre 2026</p>
+    <p class="effective-date"><strong>Derni&egrave;re mise &agrave; jour :</strong> D&eacute;cembre 2026</p>
 
     <p>
-      SiteProof (&laquo; l'application &raquo;) est con&ccedil;ue pour respecter votre vie priv&eacute;e.
+      SiteProof (&laquo; l'application &raquo;), pour iPhone, iPad et Android, est con&ccedil;ue pour respecter votre vie priv&eacute;e.
       Cette politique de confidentialit&eacute; explique quelles informations sont collect&eacute;es et comment elles sont utilis&eacute;es.
     </p>
 
@@ -362,7 +373,17 @@
       L'application n'utilise aucun serveur distant ni base de donn&eacute;es externe.
     </p>
     <p>
-      L'unique exception est la cl&eacute; de signature cryptographique d&eacute;crite &agrave; la section 7&nbsp;: si vous utilisez le Trousseau iCloud, iOS en conserve aussi une copie. Le Trousseau iCloud est un service d'Apple, associ&eacute; &agrave; votre propre compte Apple et chiffr&eacute; de bout en bout. Nous n'y avons aucun acc&egrave;s.
+      Il existe deux exceptions, toutes deux conserv&eacute;es par Apple ou Google dans votre propre compte, jamais par nous.
+      Sur iPhone et iPad, si vous utilisez le Trousseau iCloud, iOS y conserve aussi une copie de la
+      cl&eacute; de signature cryptographique d&eacute;crite &agrave; la section 7. Le Trousseau iCloud est un service d'Apple,
+      associ&eacute; &agrave; votre propre compte Apple et chiffr&eacute; de bout en bout. Nous n'y avons aucun acc&egrave;s.
+    </p>
+    <p>
+      Sur Android, si la sauvegarde de votre appareil est activ&eacute;e, le service de sauvegarde de Google conserve une copie des
+      r&eacute;glages de l'application dans votre compte Google, y compris les coordonn&eacute;es de l'entreprise que vous saisissez
+      (nom, t&eacute;l&eacute;phone, courriel, site web et page de fin de votre rapport). Vos photos, clips vid&eacute;o,
+      chantiers, logo et signatures sont exclus de cette sauvegarde, et la cl&eacute; de signature ne quitte jamais
+      l'appareil. Nous n'avons pas non plus acc&egrave;s &agrave; cette sauvegarde.
     </p>
 
     <h2>4. Analyse et rapports de plantage</h2>
@@ -376,12 +397,12 @@
       <li>&Eacute;v&eacute;nements d'utilisation et d'interaction avec les fonctionnalit&eacute;s (par exemple, qu'un rapport a &eacute;t&eacute; export&eacute;)</li>
       <li>Journaux de plantage et diagnostics d'erreur</li>
       <li>Informations g&eacute;n&eacute;rales sur l'appareil et le logiciel (mod&egrave;le d'appareil, version du syst&egrave;me d'exploitation, version de l'application, langue et r&eacute;gion)</li>
-      <li>Des identifiants g&eacute;n&eacute;r&eacute;s al&eacute;atoirement : l'identifiant d'instance d'application Firebase, un identifiant que SiteProof cr&eacute;e au premier lancement pour suivre l'utilisation de l'application au fil des sessions, et l'identifiant pour fournisseur (IDFV)</li>
+      <li>Des identifiants g&eacute;n&eacute;r&eacute;s al&eacute;atoirement : l'identifiant d'instance d'application Firebase, un identifiant que SiteProof cr&eacute;e au premier lancement pour suivre l'utilisation de l'application au fil des sessions, et, sur iPhone et iPad, l'identifiant pour fournisseur (IDFV)</li>
     </ul>
     <p>
       Nous ne collectons <strong>jamais</strong> vos photos, d&eacute;tails de chantier, notes, informations client, signatures
       ou localisation pr&eacute;cise via l'analyse. Ces donn&eacute;es servent uniquement &agrave; am&eacute;liorer l'application et ne sont
-      <strong>pas</strong> utilis&eacute;es &agrave; des fins publicitaires ; nous ne collectons pas l'identifiant publicitaire (IDFA).
+      <strong>pas</strong> utilis&eacute;es &agrave; des fins publicitaires ; nous ne collectons pas l'identifiant publicitaire (l'IDFA sur iPhone et iPad, ou l'identifiant publicitaire sur Android).
     </p>
     <p><strong>Votre contr&ocirc;le sur l'analyse et les rapports de plantage :</strong></p>
     <ul>
@@ -404,8 +425,9 @@
       <li>Remplir automatiquement les adresses</li>
     </ul>
     <p>
-      Pour convertir une localisation en adresse postale, SiteProof envoie les coordonn&eacute;es au service de g&eacute;ocodage d'Apple,
-      qui fait partie d'iOS ; le traitement de cette demande par Apple est r&eacute;gi par la politique de confidentialit&eacute; d'Apple.
+      Pour convertir une localisation en adresse postale, SiteProof envoie les coordonn&eacute;es au service de g&eacute;ocodage int&eacute;gr&eacute; &agrave; votre appareil&nbsp;: sur iPhone et iPad, celui d'Apple,
+      qui fait partie d'iOS ; sur Android, celui que fournit votre appareil, g&eacute;n&eacute;ralement celui de Google. Le traitement de cette
+      demande par cette entreprise est r&eacute;gi par sa propre politique de confidentialit&eacute;.
       Hormis ce cas, SiteProof ne transmet ni ne stocke votre localisation en dehors de votre appareil, et la localisation
       n'est jamais incluse dans les donn&eacute;es d'analyse.
       Vous pouvez d&eacute;sactiver la g&eacute;olocalisation dans l'application (<strong>R&eacute;glages &rarr; G&eacute;olocalisation automatique</strong>)
@@ -420,10 +442,10 @@
       <li>Prendre des photos avant et apr&egrave;s et filmer des clips vid&eacute;o</li>
       <li>Enregistrer le son de vos clips vid&eacute;o &mdash; le micro n'est utilis&eacute; que pendant l'enregistrement d'un clip, et vous pouvez filmer sans son ou refuser l'acc&egrave;s au micro</li>
       <li>Importer les photos et les vid&eacute;os de votre choix, telles qu'une photo avant ou apr&egrave;s, un clip vid&eacute;o, une photo de couverture de rapport ou le logo de votre entreprise &mdash; le s&eacute;lecteur de photos du syst&egrave;me ne partage que les &eacute;l&eacute;ments que vous s&eacute;lectionnez</li>
-      <li>Enregistrer les images et vid&eacute;os g&eacute;n&eacute;r&eacute;es dans votre phototh&egrave;que (cela ne n&eacute;cessite que l'autorisation d'ajouter des photos)</li>
+      <li>Enregistrer les images et vid&eacute;os g&eacute;n&eacute;r&eacute;es dans votre phototh&egrave;que (sur iPhone et iPad, cela ne n&eacute;cessite que l'autorisation d'ajouter des photos&nbsp;; sur Android, seules les versions 8 et 9 demandent l'acc&egrave;s au stockage, et uniquement lorsque vous enregistrez)</li>
     </ul>
     <p>
-      Les rapports PDF et les dossiers de preuves ne sont enregistr&eacute;s dans l'application Fichiers ou partag&eacute;s que lorsque vous le choisissez.
+      Les rapports PDF et les dossiers de preuves ne sont enregistr&eacute;s (dans l'application Fichiers sur iPhone et iPad, ou dans un dossier de votre choix sur Android) ou partag&eacute;s que lorsque vous le choisissez.
       Toutes les photos, vid&eacute;os et tous les enregistrements restent sur votre appareil sauf si vous choisissez de les partager.
     </p>
 
@@ -433,18 +455,18 @@
     </p>
     <ul>
       <li>Les photos et les clips vid&eacute;o sont trait&eacute;s &agrave; l'aide de fonctions de hachage cryptographiques (SHA-256) pour g&eacute;n&eacute;rer des empreintes infalsifiables</li>
-      <li>Des signatures HMAC sont cr&eacute;&eacute;es &agrave; l'aide d'une cl&eacute; g&eacute;n&eacute;r&eacute;e sur votre appareil et stock&eacute;e de mani&egrave;re s&eacute;curis&eacute;e dans le trousseau iOS</li>
+      <li>Des signatures HMAC sont cr&eacute;&eacute;es &agrave; l'aide d'une cl&eacute; g&eacute;n&eacute;r&eacute;e sur votre appareil et stock&eacute;e de mani&egrave;re s&eacute;curis&eacute;e dans le trousseau iOS sur iPhone et iPad, ou dans l'Android Keystore sur Android</li>
       <li>Une approbation client scelle les empreintes de toutes les photos et de tous les clips vid&eacute;o du chantier</li>
       <li>Toutes les donn&eacute;es de v&eacute;rification sont stock&eacute;es localement sur votre appareil</li>
     </ul>
     <p>
-      Ce processus est enti&egrave;rement r&eacute;alis&eacute; sur l'appareil. Nous ne recevons jamais la cl&eacute; cryptographique, et elle n'est transmise &agrave; aucun de nos services. Si vous utilisez le Trousseau iCloud, iOS en conserve aussi une copie, afin que les signatures cr&eacute;&eacute;es sur un appareil puissent encore &ecirc;tre v&eacute;rifi&eacute;es apr&egrave;s votre passage &agrave; un nouvel appareil. Cette copie est chiffr&eacute;e de bout en bout par Apple et n'est accessible qu'aux appareils connect&eacute;s &agrave; votre compte Apple.
+      Ce processus est enti&egrave;rement r&eacute;alis&eacute; sur l'appareil. Nous ne recevons jamais la cl&eacute; cryptographique, et elle n'est transmise &agrave; aucun de nos services. Si vous utilisez le Trousseau iCloud, iOS en conserve aussi une copie, afin que les signatures cr&eacute;&eacute;es sur un appareil puissent encore &ecirc;tre v&eacute;rifi&eacute;es apr&egrave;s votre passage &agrave; un nouvel appareil. Cette copie est chiffr&eacute;e de bout en bout par Apple et n'est accessible qu'aux appareils connect&eacute;s &agrave; votre compte Apple. Sur Android, la cl&eacute; ne quitte jamais l'appareil&nbsp;: elle n'est copi&eacute;e dans aucun service en nuage ni aucune sauvegarde.
     </p>
 
     <h2>8. Achats int&eacute;gr&eacute;s</h2>
     <p>
       SiteProof propose un achat unique pour d&eacute;bloquer les fonctionnalit&eacute;s Pro.
-      Les paiements sont trait&eacute;s de mani&egrave;re s&eacute;curis&eacute;e par Apple via l'App Store.
+      Les paiements sont trait&eacute;s de mani&egrave;re s&eacute;curis&eacute;e par Apple via l'App Store sur iPhone et iPad, et par Google via Google Play sur Android.
       SiteProof n'a pas acc&egrave;s &agrave; vos informations de paiement.
     </p>
 
@@ -453,7 +475,7 @@
       SiteProof ne vend pas vos donn&eacute;es. &Agrave; l'exception des donn&eacute;es d'analyse et de rapport de plantage
       d&eacute;crites &agrave; la section 4 (trait&eacute;es par Google pour nous aider &agrave; am&eacute;liorer l'application), SiteProof ne transmet
       pas vos donn&eacute;es &agrave; des tiers. Votre contenu n'est partag&eacute; que lorsque vous choisissez explicitement d'exporter
-      ou d'envoyer des fichiers (par exemple, par courriel, AirDrop ou d'autres applications).
+      ou d'envoyer des fichiers (par exemple, par courriel, AirDrop, Quick Share ou d'autres applications).
     </p>
 
     <h2>10. Suppression des donn&eacute;es</h2>
@@ -466,8 +488,8 @@
     </ul>
     <p>
       La suppression de l'application entra&icirc;ne la suppression des photos, des chantiers et des autres donn&eacute;es qu'elle stocke sur votre appareil.
-      iOS peut conserver la cl&eacute; de signature cryptographique de l'application dans le trousseau une fois l'application supprim&eacute;e ;
-      cette cl&eacute; ne contient aucune information personnelle, ne nous est jamais envoy&eacute;e et est r&eacute;utilis&eacute;e si vous r&eacute;installez SiteProof. Si vous utilisez le Trousseau iCloud, une copie de la cl&eacute; y est &eacute;galement conserv&eacute;e (section 7).
+      Sur iPhone et iPad, iOS peut conserver la cl&eacute; de signature cryptographique de l'application dans le trousseau une fois l'application supprim&eacute;e ;
+      cette cl&eacute; ne contient aucune information personnelle, ne nous est jamais envoy&eacute;e et est r&eacute;utilis&eacute;e si vous r&eacute;installez SiteProof. Si vous utilisez le Trousseau iCloud, une copie de la cl&eacute; y est &eacute;galement conserv&eacute;e (section 7). Sur Android, la suppression de l'application supprime aussi sa cl&eacute; de signature&nbsp;; une copie des r&eacute;glages de l'application peut subsister dans la sauvegarde de votre compte Google (section 3), que vous pouvez g&eacute;rer dans les r&eacute;glages de sauvegarde de votre appareil.
     </p>
     <p>
       Les donn&eacute;es d'analyse et de plantage d&eacute;j&agrave; envoy&eacute;es (section 4) sont conserv&eacute;es par Google conform&eacute;ment aux param&egrave;tres
@@ -546,10 +568,10 @@
     <!-- ============================================================ -->
     <div id="es">
     <h2 style="font-size: 1.4em; color: #2563eb;">Espa&ntilde;ol</h2>
-    <p class="effective-date"><strong>&Uacute;ltima actualizaci&oacute;n:</strong> Noviembre 2026</p>
+    <p class="effective-date"><strong>&Uacute;ltima actualizaci&oacute;n:</strong> Diciembre 2026</p>
 
     <p>
-      SiteProof (&laquo;la aplicaci&oacute;n&raquo;) est&aacute; dise&ntilde;ada para respetar su privacidad.
+      SiteProof (&laquo;la aplicaci&oacute;n&raquo;), para iPhone, iPad y Android, est&aacute; dise&ntilde;ada para respetar su privacidad.
       Esta Pol&iacute;tica de Privacidad explica qu&eacute; informaci&oacute;n se recopila y c&oacute;mo se utiliza.
     </p>
 
@@ -583,7 +605,17 @@
       La aplicaci&oacute;n no opera ning&uacute;n servidor remoto ni base de datos externa.
     </p>
     <p>
-      La &uacute;nica excepci&oacute;n es la clave de firma criptogr&aacute;fica descrita en la Secci&oacute;n 7: si utiliza el llavero de iCloud, iOS tambi&eacute;n guarda all&iacute; una copia de esa clave. El llavero de iCloud es un servicio de Apple, vinculado a su propia cuenta de Apple y cifrado de extremo a extremo. Nosotros no tenemos acceso a &eacute;l.
+      Hay dos excepciones, ambas conservadas por Apple o Google en su propia cuenta, nunca por nosotros.
+      En iPhone y iPad, si utiliza el llavero de iCloud, iOS tambi&eacute;n guarda all&iacute; una copia de la
+      clave de firma criptogr&aacute;fica descrita en la Secci&oacute;n 7. El llavero de iCloud es un servicio de Apple,
+      vinculado a su propia cuenta de Apple y cifrado de extremo a extremo. Nosotros no tenemos acceso a &eacute;l.
+    </p>
+    <p>
+      En Android, si la copia de seguridad de su dispositivo est&aacute; activada, el servicio de copia de seguridad de Google guarda en su
+      cuenta de Google una copia de los ajustes de la aplicaci&oacute;n, incluidos los datos de la empresa que usted introduce
+      (nombre, tel&eacute;fono, correo electr&oacute;nico, sitio web y la contraportada de su informe). Sus fotos, clips de video,
+      trabajos, logo y firmas quedan fuera de esa copia de seguridad, y la clave de firma nunca sale
+      del dispositivo. Tampoco tenemos acceso a esa copia de seguridad.
     </p>
 
     <h2>4. An&aacute;lisis e informes de fallos</h2>
@@ -597,12 +629,12 @@
       <li>Eventos de uso e interacci&oacute;n con funciones (por ejemplo, que se export&oacute; un informe)</li>
       <li>Registros de fallos y diagn&oacute;sticos de errores</li>
       <li>Informaci&oacute;n general del dispositivo y del software (modelo del dispositivo, versi&oacute;n del sistema operativo, versi&oacute;n de la aplicaci&oacute;n, idioma y regi&oacute;n)</li>
-      <li>Identificadores generados aleatoriamente: el identificador de instancia de la aplicaci&oacute;n de Firebase, un identificador que SiteProof crea en el primer inicio para seguir el uso de la aplicaci&oacute;n entre sesiones, y el identificador de proveedor (IDFV)</li>
+      <li>Identificadores generados aleatoriamente: el identificador de instancia de la aplicaci&oacute;n de Firebase, un identificador que SiteProof crea en el primer inicio para seguir el uso de la aplicaci&oacute;n entre sesiones, y, en iPhone y iPad, el identificador de proveedor (IDFV)</li>
     </ul>
     <p>
       <strong>Nunca</strong> recopilamos sus fotos, detalles de trabajos, notas, informaci&oacute;n de clientes, firmas
       ni ubicaci&oacute;n precisa a trav&eacute;s del an&aacute;lisis. Estos datos se usan &uacute;nicamente para mejorar la aplicaci&oacute;n y
-      <strong>no</strong> se utilizan con fines publicitarios; no recopilamos el identificador de publicidad (IDFA).
+      <strong>no</strong> se utilizan con fines publicitarios; no recopilamos el identificador de publicidad (el IDFA en iPhone y iPad, o el ID de publicidad en Android).
     </p>
     <p><strong>Su control sobre el an&aacute;lisis y los informes de fallos:</strong></p>
     <ul>
@@ -625,8 +657,9 @@
       <li>Completar direcciones autom&aacute;ticamente</li>
     </ul>
     <p>
-      Para convertir una ubicaci&oacute;n en una direcci&oacute;n postal, SiteProof env&iacute;a las coordenadas al servicio de geocodificaci&oacute;n de Apple,
-      que forma parte de iOS; el tratamiento de dicha solicitud por parte de Apple se rige por la Pol&iacute;tica de Privacidad de Apple.
+      Para convertir una ubicaci&oacute;n en una direcci&oacute;n postal, SiteProof env&iacute;a las coordenadas al servicio de geocodificaci&oacute;n integrado en su dispositivo: en iPhone y iPad, el de Apple,
+      que forma parte de iOS; en Android, el que proporciona su dispositivo, normalmente el de Google. El tratamiento de dicha
+      solicitud por parte de esa empresa se rige por su propia pol&iacute;tica de privacidad.
       Salvo en este caso, SiteProof no transmite ni almacena su ubicaci&oacute;n fuera de su dispositivo, y la ubicaci&oacute;n nunca se incluye
       en los datos de an&aacute;lisis.
       Puede desactivar el geoetiquetado en la aplicaci&oacute;n (<strong>Ajustes &rarr; Geoetiquetado autom&aacute;tico</strong>) o desactivar
@@ -641,10 +674,10 @@
       <li>Capturar fotos antes y despu&eacute;s y grabar clips de video</li>
       <li>Grabar sonido con sus clips de video &mdash; el micr&oacute;fono solo se usa mientras graba un clip, y puede grabar sin sonido o rechazar el acceso al micr&oacute;fono</li>
       <li>Importar las fotos y los videos que usted elija, como una foto de antes o de despu&eacute;s, un clip de video, una foto de portada del informe o el logo de su empresa; el selector de fotos del sistema solo comparte los elementos que usted seleccione</li>
-      <li>Guardar im&aacute;genes y videos generados en su fototeca (esto solo requiere permiso para a&ntilde;adir fotos)</li>
+      <li>Guardar im&aacute;genes y videos generados en su fototeca (en iPhone y iPad esto solo requiere permiso para a&ntilde;adir fotos; en Android, solo las versiones 8 y 9 piden acceso al almacenamiento, y &uacute;nicamente cuando usted guarda)</li>
     </ul>
     <p>
-      Los informes PDF y los paquetes de evidencias solo se guardan en la aplicaci&oacute;n Archivos o se comparten cuando usted as&iacute; lo decide.
+      Los informes PDF y los paquetes de evidencias solo se guardan (en la aplicaci&oacute;n Archivos en iPhone y iPad, o en una carpeta que usted elija en Android) o se comparten cuando usted as&iacute; lo decide.
       Todas las fotos, videos y grabaciones permanecen en su dispositivo a menos que elija compartirlos.
     </p>
 
@@ -654,18 +687,18 @@
     </p>
     <ul>
       <li>Las fotos y los clips de video se procesan mediante funciones de hash criptogr&aacute;fico (SHA-256) para generar huellas a prueba de manipulaci&oacute;n</li>
-      <li>Se crean firmas HMAC utilizando una clave generada en su dispositivo y almacenada de forma segura en el llavero de iOS</li>
+      <li>Se crean firmas HMAC utilizando una clave generada en su dispositivo y almacenada de forma segura en el llavero de iOS en iPhone y iPad, o en el Android Keystore en Android</li>
       <li>Una aprobaci&oacute;n del cliente sella las huellas de todas las fotos y todos los clips de video del trabajo</li>
       <li>Todos los datos de verificaci&oacute;n se almacenan localmente en su dispositivo</li>
     </ul>
     <p>
-      Este proceso se realiza completamente en el dispositivo. La clave criptogr&aacute;fica nunca se nos env&iacute;a ni se transmite a ning&uacute;n servicio nuestro. Si utiliza el llavero de iCloud, iOS tambi&eacute;n guarda all&iacute; una copia de la clave, para que las firmas creadas en un dispositivo puedan seguir comprob&aacute;ndose despu&eacute;s de pasar a uno nuevo. Apple cifra esa copia de extremo a extremo y solo est&aacute; disponible en los dispositivos con la sesi&oacute;n iniciada en su cuenta de Apple.
+      Este proceso se realiza completamente en el dispositivo. La clave criptogr&aacute;fica nunca se nos env&iacute;a ni se transmite a ning&uacute;n servicio nuestro. Si utiliza el llavero de iCloud, iOS tambi&eacute;n guarda all&iacute; una copia de la clave, para que las firmas creadas en un dispositivo puedan seguir comprob&aacute;ndose despu&eacute;s de pasar a uno nuevo. Apple cifra esa copia de extremo a extremo y solo est&aacute; disponible en los dispositivos con la sesi&oacute;n iniciada en su cuenta de Apple. En Android, la clave nunca sale del dispositivo: no se copia en ning&uacute;n servicio en la nube ni en ninguna copia de seguridad.
     </p>
 
     <h2>8. Compras dentro de la aplicaci&oacute;n</h2>
     <p>
       SiteProof ofrece una compra &uacute;nica para desbloquear las funciones Pro.
-      Los pagos se procesan de forma segura por Apple a trav&eacute;s del App Store.
+      Los pagos se procesan de forma segura por Apple a trav&eacute;s del App Store en iPhone y iPad, y por Google a trav&eacute;s de Google Play en Android.
       SiteProof no tiene acceso a su informaci&oacute;n de pago.
     </p>
 
@@ -674,7 +707,7 @@
       SiteProof no vende sus datos. Salvo los datos de an&aacute;lisis e informes de fallos descritos en la
       Secci&oacute;n 4 (procesados por Google para ayudarnos a mejorar la aplicaci&oacute;n), SiteProof no transmite sus datos
       a terceros. Su contenido solo se comparte cuando usted elige expl&iacute;citamente exportar o enviar archivos
-      (por ejemplo, por correo electr&oacute;nico, AirDrop u otras aplicaciones).
+      (por ejemplo, por correo electr&oacute;nico, AirDrop, Quick Share u otras aplicaciones).
     </p>
 
     <h2>10. Eliminaci&oacute;n de datos</h2>
@@ -687,8 +720,8 @@
     </ul>
     <p>
       Eliminar la aplicaci&oacute;n borra las fotos, los trabajos y los dem&aacute;s datos que esta almacena en su dispositivo.
-      iOS puede conservar la clave de firma criptogr&aacute;fica de la aplicaci&oacute;n en el llavero una vez eliminada la aplicaci&oacute;n;
-      la clave no contiene informaci&oacute;n personal, no se nos env&iacute;a nunca y se vuelve a utilizar si reinstala SiteProof. Si utiliza el llavero de iCloud, tambi&eacute;n se guarda all&iacute; una copia de la clave (Secci&oacute;n 7).
+      En iPhone y iPad, iOS puede conservar la clave de firma criptogr&aacute;fica de la aplicaci&oacute;n en el llavero una vez eliminada la aplicaci&oacute;n;
+      la clave no contiene informaci&oacute;n personal, no se nos env&iacute;a nunca y se vuelve a utilizar si reinstala SiteProof. Si utiliza el llavero de iCloud, tambi&eacute;n se guarda all&iacute; una copia de la clave (Secci&oacute;n 7). En Android, al eliminar la aplicaci&oacute;n tambi&eacute;n se elimina su clave de firma; puede quedar una copia de los ajustes de la aplicaci&oacute;n en la copia de seguridad de su cuenta de Google (Secci&oacute;n 3), que puede gestionar en los ajustes de copia de seguridad de su dispositivo.
     </p>
     <p>
       Google conserva los datos de an&aacute;lisis y de fallos que ya se hayan enviado (Secci&oacute;n 4) conforme a la configuraci&oacute;n
@@ -767,10 +800,10 @@
     <!-- ============================================================ -->
     <div id="de">
     <h2 style="font-size: 1.4em; color: #2563eb;">Deutsch</h2>
-    <p class="effective-date"><strong>Zuletzt aktualisiert:</strong> November 2026</p>
+    <p class="effective-date"><strong>Zuletzt aktualisiert:</strong> Dezember 2026</p>
 
     <p>
-      SiteProof (&bdquo;die App&ldquo;) ist so konzipiert, dass Ihre Privatsph&auml;re respektiert wird.
+      SiteProof (&bdquo;die App&ldquo;) f&uuml;r iPhone, iPad und Android ist so konzipiert, dass Ihre Privatsph&auml;re respektiert wird.
       Diese Datenschutzerkl&auml;rung erl&auml;utert, welche Informationen erhoben werden und wie sie verwendet werden.
     </p>
 
@@ -804,7 +837,11 @@
       Die App betreibt keine Remote-Server oder externen Datenbanken.
     </p>
     <p>
-      Die einzige Ausnahme ist der in Abschnitt 7 beschriebene kryptografische Signaturschl&uuml;ssel: Wenn Sie den iCloud-Schl&uuml;sselbund verwenden, bewahrt iOS dort auch eine Kopie dieses Schl&uuml;ssels auf. Der iCloud-Schl&uuml;sselbund ist ein Dienst von Apple, ist an Ihren eigenen Apple-Account gebunden und Ende-zu-Ende-verschl&uuml;sselt. Wir haben keinen Zugriff darauf.
+      Es gibt zwei Ausnahmen, die beide von Apple oder Google unter Ihrem eigenen Konto aufbewahrt werden, niemals von uns.
+      Wenn Sie auf iPhone und iPad den iCloud-Schl&uuml;sselbund verwenden, bewahrt iOS dort auch eine Kopie des in Abschnitt 7 beschriebenen kryptografischen Signaturschl&uuml;ssels auf. Der iCloud-Schl&uuml;sselbund ist ein Dienst von Apple, ist an Ihren eigenen Apple-Account gebunden und Ende-zu-Ende-verschl&uuml;sselt. Wir haben keinen Zugriff darauf.
+    </p>
+    <p>
+      Wenn auf Android die Sicherung Ihres Ger&auml;ts aktiviert ist, bewahrt der Google-Sicherungsdienst in Ihrem Google-Konto eine Kopie der Einstellungen der App auf, einschlie&szlig;lich der von Ihnen eingegebenen Firmendaten (Name, Telefon, E-Mail, Website und die R&uuml;ckseite Ihres Berichts). Ihre Fotos, Videoclips, Auftr&auml;ge, Ihr Logo und Ihre Unterschriften sind von dieser Sicherung ausgenommen, und der Signaturschl&uuml;ssel verl&auml;sst das Ger&auml;t nie. Auch auf diese Sicherung haben wir keinen Zugriff.
     </p>
 
     <h2>4. Analyse und Absturzberichte</h2>
@@ -818,12 +855,12 @@
       <li>Nutzungs- und Funktionsinteraktionsereignisse (zum Beispiel, dass ein Bericht exportiert wurde)</li>
       <li>Absturzprotokolle und Fehlerdiagnosen</li>
       <li>Allgemeine Ger&auml;te- und Softwareinformationen (Ger&auml;temodell, Betriebssystemversion, App-Version, Sprache und Region)</li>
-      <li>Zuf&auml;llig generierte Kennungen: die Firebase-App-Instanz-Kennung, eine Kennung, die SiteProof beim ersten Start erstellt, um die App-Nutzung &uuml;ber Sitzungen hinweg nachzuvollziehen, und die Identifier-for-Vendor-Kennung (IDFV)</li>
+      <li>Zuf&auml;llig generierte Kennungen: die Firebase-App-Instanz-Kennung, eine Kennung, die SiteProof beim ersten Start erstellt, um die App-Nutzung &uuml;ber Sitzungen hinweg nachzuvollziehen, und, auf iPhone und iPad, die Identifier-for-Vendor-Kennung (IDFV)</li>
     </ul>
     <p>
       Wir erheben <strong>niemals</strong> Ihre Fotos, Auftragsdetails, Notizen, Kundeninformationen, Unterschriften
       oder Ihren genauen Standort &uuml;ber die Analyse. Diese Daten werden ausschlie&szlig;lich zur Verbesserung der App
-      verwendet und <strong>nicht</strong> f&uuml;r Werbung; wir erheben nicht die Werbekennung (IDFA).
+      verwendet und <strong>nicht</strong> f&uuml;r Werbung; wir erheben nicht die Werbekennung (die IDFA auf iPhone und iPad bzw. die Werbe-ID auf Android).
     </p>
     <p><strong>Ihre Kontrolle &uuml;ber Analyse und Absturzberichte:</strong></p>
     <ul>
@@ -846,8 +883,9 @@
       <li>Adressen automatisch auszuf&uuml;llen</li>
     </ul>
     <p>
-      Um einen Standort in eine Stra&szlig;enadresse umzuwandeln, sendet SiteProof die Koordinaten an den Geocodierungsdienst
-      von Apple, der Teil von iOS ist; f&uuml;r die Verarbeitung dieser Anfrage durch Apple gilt die Datenschutzrichtlinie von Apple.
+      Um einen Standort in eine Stra&szlig;enadresse umzuwandeln, sendet SiteProof die Koordinaten an den in Ihr Ger&auml;t integrierten
+      Geocodierungsdienst: auf iPhone und iPad den von Apple, der Teil von iOS ist; auf Android den, den Ihr Ger&auml;t bereitstellt, in der Regel den von Google.
+      F&uuml;r die Verarbeitung dieser Anfrage durch das jeweilige Unternehmen gilt dessen eigene Datenschutzrichtlinie.
       Abgesehen davon &uuml;bertr&auml;gt oder speichert SiteProof Ihren Standort nicht au&szlig;erhalb Ihres Ger&auml;ts, und der Standort wird
       niemals in die Analysedaten aufgenommen.
       Sie k&ouml;nnen die Standortmarkierung in der App ausschalten (<strong>Einstellungen &rarr; Automatische GPS-Markierung</strong>)
@@ -862,10 +900,10 @@
       <li>Vorher- und Nachher-Fotos aufzunehmen und Videoclips aufzuzeichnen</li>
       <li>Ton zu Ihren Videoclips aufzunehmen &mdash; das Mikrofon wird nur w&auml;hrend der Aufnahme eines Clips verwendet, und Sie k&ouml;nnen ohne Ton aufnehmen oder den Mikrofonzugriff ablehnen</li>
       <li>Fotos und Videos Ihrer Wahl zu importieren, etwa ein Vorher- oder Nachher-Foto, einen Videoclip, ein Titelfoto f&uuml;r den Bericht oder Ihr Firmenlogo &mdash; die Fotoauswahl des Systems gibt nur die Elemente weiter, die Sie ausw&auml;hlen</li>
-      <li>Generierte Bilder und Videos in Ihrer Fotomediathek zu speichern (hierf&uuml;r ist nur die Berechtigung zum Hinzuf&uuml;gen von Fotos erforderlich)</li>
+      <li>Generierte Bilder und Videos in Ihrer Fotomediathek zu speichern (auf iPhone und iPad ist hierf&uuml;r nur die Berechtigung zum Hinzuf&uuml;gen von Fotos erforderlich; auf Android fragen nur die Versionen 8 und 9 nach Speicherzugriff, und nur beim Speichern)</li>
     </ul>
     <p>
-      PDF-Berichte und Beweispakete werden nur dann in der Dateien-App gespeichert oder geteilt, wenn Sie sich daf&uuml;r entscheiden.
+      PDF-Berichte und Beweispakete werden nur dann gespeichert (in der Dateien-App auf iPhone und iPad bzw. in einem von Ihnen gew&auml;hlten Ordner auf Android) oder geteilt, wenn Sie sich daf&uuml;r entscheiden.
       Alle Fotos, Videos und Aufnahmen verbleiben auf Ihrem Ger&auml;t, es sei denn, Sie entscheiden sich, sie zu teilen.
     </p>
 
@@ -875,18 +913,18 @@
     </p>
     <ul>
       <li>Fotos und Videoclips werden mit kryptografischen Hashfunktionen (SHA-256) verarbeitet, um manipulationssichere Fingerabdr&uuml;cke zu erzeugen</li>
-      <li>HMAC-Signaturen werden mit einem auf Ihrem Ger&auml;t erzeugten Schl&uuml;ssel erstellt, der sicher im iOS-Schl&uuml;sselbund gespeichert ist</li>
+      <li>HMAC-Signaturen werden mit einem auf Ihrem Ger&auml;t erzeugten Schl&uuml;ssel erstellt, der sicher auf iPhone und iPad im iOS-Schl&uuml;sselbund bzw. auf Android im Android Keystore gespeichert ist</li>
       <li>Eine Kundenfreigabe versiegelt die Fingerabdr&uuml;cke aller Fotos und Videoclips des Auftrags</li>
       <li>Alle Verifizierungsdaten werden lokal auf Ihrem Ger&auml;t gespeichert</li>
     </ul>
     <p>
-      Dieser Prozess wird vollst&auml;ndig auf dem Ger&auml;t durchgef&uuml;hrt. Der kryptografische Schl&uuml;ssel wird weder an uns noch an einen unserer Dienste gesendet. Wenn Sie den iCloud-Schl&uuml;sselbund verwenden, bewahrt iOS dort ebenfalls eine Kopie des Schl&uuml;ssels auf, damit Signaturen, die auf einem Ger&auml;t erstellt wurden, auch nach dem Wechsel zu einem neuen Ger&auml;t noch gepr&uuml;ft werden k&ouml;nnen. Diese Kopie wird von Apple Ende-zu-Ende-verschl&uuml;sselt und ist nur auf Ger&auml;ten verf&uuml;gbar, die bei Ihrem Apple-Account angemeldet sind.
+      Dieser Prozess wird vollst&auml;ndig auf dem Ger&auml;t durchgef&uuml;hrt. Der kryptografische Schl&uuml;ssel wird weder an uns noch an einen unserer Dienste gesendet. Wenn Sie den iCloud-Schl&uuml;sselbund verwenden, bewahrt iOS dort ebenfalls eine Kopie des Schl&uuml;ssels auf, damit Signaturen, die auf einem Ger&auml;t erstellt wurden, auch nach dem Wechsel zu einem neuen Ger&auml;t noch gepr&uuml;ft werden k&ouml;nnen. Diese Kopie wird von Apple Ende-zu-Ende-verschl&uuml;sselt und ist nur auf Ger&auml;ten verf&uuml;gbar, die bei Ihrem Apple-Account angemeldet sind. Auf Android verl&auml;sst der Schl&uuml;ssel das Ger&auml;t nie: Er wird weder in einen Cloud-Dienst noch in eine Sicherung kopiert.
     </p>
 
     <h2>8. In-App-K&auml;ufe</h2>
     <p>
       SiteProof bietet einen einmaligen Kauf an, um Pro-Funktionen freizuschalten.
-      Zahlungen werden sicher von Apple &uuml;ber den App Store abgewickelt.
+      Zahlungen werden auf iPhone und iPad sicher von Apple &uuml;ber den App Store und auf Android von Google &uuml;ber Google Play abgewickelt.
       SiteProof hat keinen Zugriff auf Ihre Zahlungsinformationen.
     </p>
 
@@ -895,7 +933,7 @@
       SiteProof verkauft Ihre Daten nicht. Mit Ausnahme der Analyse- und Absturzberichtsdaten, die in
       Abschnitt 4 beschrieben sind (von Google verarbeitet, um uns bei der Verbesserung der App zu helfen),
       &uuml;bermittelt SiteProof Ihre Daten nicht an Dritte. Ihre Inhalte werden nur geteilt, wenn Sie sich
-      ausdr&uuml;cklich daf&uuml;r entscheiden, Dateien zu exportieren oder zu senden (z.&nbsp;B. per E-Mail, AirDrop oder andere Apps).
+      ausdr&uuml;cklich daf&uuml;r entscheiden, Dateien zu exportieren oder zu senden (z.&nbsp;B. per E-Mail, AirDrop, Quick Share oder andere Apps).
     </p>
 
     <h2>10. Datenl&ouml;schung</h2>
@@ -908,8 +946,8 @@
     </ul>
     <p>
       Das L&ouml;schen der App entfernt die Fotos, Auftr&auml;ge und sonstigen Daten, die sie auf Ihrem Ger&auml;t speichert.
-      iOS kann den kryptografischen Signaturschl&uuml;ssel der App nach deren L&ouml;schung im Schl&uuml;sselbund behalten;
-      der Schl&uuml;ssel enth&auml;lt keine personenbezogenen Daten, wird niemals an uns gesendet und wird wiederverwendet, wenn Sie SiteProof erneut installieren. Wenn Sie den iCloud-Schl&uuml;sselbund verwenden, wird dort ebenfalls eine Kopie des Schl&uuml;ssels aufbewahrt (Abschnitt 7).
+      Auf iPhone und iPad kann iOS den kryptografischen Signaturschl&uuml;ssel der App nach deren L&ouml;schung im Schl&uuml;sselbund behalten;
+      der Schl&uuml;ssel enth&auml;lt keine personenbezogenen Daten, wird niemals an uns gesendet und wird wiederverwendet, wenn Sie SiteProof erneut installieren. Wenn Sie den iCloud-Schl&uuml;sselbund verwenden, wird dort ebenfalls eine Kopie des Schl&uuml;ssels aufbewahrt (Abschnitt 7). Auf Android wird mit dem Entfernen der App auch ihr Signaturschl&uuml;ssel gel&ouml;scht; eine Kopie der Einstellungen der App kann in der Sicherung Ihres Google-Kontos verbleiben (Abschnitt 3), die Sie in den Sicherungseinstellungen Ihres Ger&auml;ts verwalten k&ouml;nnen.
     </p>
     <p>
       Bereits &uuml;bermittelte Analyse- und Absturzdaten (Abschnitt 4) werden von Google gem&auml;&szlig; den Einstellungen zur
@@ -988,10 +1026,10 @@
     <!-- ============================================================ -->
     <div id="pt">
     <h2 style="font-size: 1.4em; color: #2563eb;">Português</h2>
-    <p class="effective-date"><strong>Última atualização:</strong> Novembro de 2026</p>
+    <p class="effective-date"><strong>Última atualização:</strong> Dezembro de 2026</p>
 
     <p>
-      O SiteProof ("a aplicação") foi concebido para respeitar a sua privacidade.
+      O SiteProof ("a aplicação"), para iPhone, iPad e Android, foi concebido para respeitar a sua privacidade.
       Esta Política de Privacidade explica que informações são recolhidas e como são utilizadas.
     </p>
 
@@ -1025,7 +1063,11 @@
       A aplicação não opera quaisquer servidores de retaguarda nem bases de dados remotas.
     </p>
     <p>
-      A única exceção é a chave de assinatura criptográfica descrita na Secção 7: se utilizar o Porta-chaves iCloud, o iOS guarda também aí uma cópia dessa chave. O Porta-chaves iCloud é um serviço da Apple, associado à sua própria conta Apple e com encriptação de ponta a ponta. Não temos acesso ao mesmo.
+      Existem duas exceções, ambas guardadas pela Apple ou pela Google na sua própria conta, nunca por nós.
+      No iPhone e no iPad, se utilizar o Porta-chaves iCloud, o iOS guarda também aí uma cópia da chave de assinatura criptográfica descrita na Secção 7. O Porta-chaves iCloud é um serviço da Apple, associado à sua própria conta Apple e com encriptação de ponta a ponta. Não temos acesso ao mesmo.
+    </p>
+    <p>
+      No Android, se a cópia de segurança do seu dispositivo estiver ativada, o serviço de cópia de segurança da Google guarda na sua conta Google uma cópia das definições da aplicação, incluindo os dados da empresa que introduzir (nome, telefone, e-mail, site e a contracapa do seu relatório). As suas fotos, clips de vídeo, trabalhos, logotipo e assinaturas ficam fora dessa cópia de segurança, e a chave de assinatura nunca sai do dispositivo. Também não temos acesso a essa cópia de segurança.
     </p>
 
     <h2>4. Análises e Relatórios de Falhas</h2>
@@ -1039,12 +1081,12 @@
       <li>Eventos de utilização da aplicação e de interação com funcionalidades (por exemplo, que um relatório foi exportado)</li>
       <li>Registos de falhas e diagnósticos de erros</li>
       <li>Informações gerais do dispositivo e do software (modelo do dispositivo, versão do sistema operativo, versão da aplicação, idioma e região)</li>
-      <li>Identificadores gerados aleatoriamente: o identificador de instância da aplicação do Firebase, um identificador que o SiteProof cria no primeiro arranque para acompanhar a utilização da aplicação ao longo das sessões, e o Identificador para Fornecedores (IDFV)</li>
+      <li>Identificadores gerados aleatoriamente: o identificador de instância da aplicação do Firebase, um identificador que o SiteProof cria no primeiro arranque para acompanhar a utilização da aplicação ao longo das sessões, e, no iPhone e no iPad, o Identificador para Fornecedores (IDFV)</li>
     </ul>
     <p>
       <strong>Nunca</strong> recolhemos as suas fotos, detalhes de trabalhos, notas, informações de clientes, assinaturas
       ou localização precisa através das análises. Estes dados são utilizados apenas para melhorar a aplicação e
-      <strong>não</strong> são utilizados para publicidade; não recolhemos o identificador de publicidade (IDFA).
+      <strong>não</strong> são utilizados para publicidade; não recolhemos o identificador de publicidade (o IDFA no iPhone e no iPad, ou o ID de publicidade no Android).
     </p>
     <p><strong>O seu controlo sobre as análises e os relatórios de falhas:</strong></p>
     <ul>
@@ -1067,8 +1109,9 @@
       <li>Preencher automaticamente endereços</li>
     </ul>
     <p>
-      Para converter uma localização numa morada, o SiteProof envia as coordenadas para o serviço de geocodificação da Apple,
-      que faz parte do iOS; o tratamento desse pedido pela Apple está abrangido pela Política de Privacidade da Apple.
+      Para converter uma localização numa morada, o SiteProof envia as coordenadas para o serviço de geocodificação
+      integrado no seu dispositivo: no iPhone e no iPad, o da Apple, que faz parte do iOS; no Android, o que o seu dispositivo fornece, normalmente o da Google.
+      O tratamento desse pedido por essa empresa está abrangido pela respetiva Política de Privacidade.
       Com exceção deste caso, o SiteProof não transmite nem armazena a sua localização fora do seu dispositivo, e a localização
       nunca é incluída nas análises.
       Pode desligar a marcação de localização na aplicação (<strong>Definições &rarr; Marcação GPS automática</strong>)
@@ -1083,10 +1126,10 @@
       <li>Capturar fotos de antes e depois e gravar clips de vídeo</li>
       <li>Gravar som com os seus clips de vídeo &mdash; o microfone só é usado enquanto grava um clip, e pode gravar sem som ou recusar o acesso ao microfone</li>
       <li>Importar as fotos e os vídeos que escolher, como uma foto de antes ou de depois, um clip de vídeo, uma foto de capa do relatório ou o logotipo da sua empresa &mdash; o seletor de fotos do sistema partilha apenas os itens que selecionar</li>
-      <li>Guardar imagens e vídeos gerados na sua biblioteca de fotos (para tal, apenas é necessária a permissão para adicionar fotos)</li>
+      <li>Guardar imagens e vídeos gerados na sua biblioteca de fotos (no iPhone e no iPad, para tal apenas é necessária a permissão para adicionar fotos; no Android, só as versões 8 e 9 pedem acesso ao armazenamento, e apenas quando guarda)</li>
     </ul>
     <p>
-      Os relatórios PDF e os pacotes de evidências só são guardados na aplicação Ficheiros ou partilhados quando assim o decidir.
+      Os relatórios PDF e os pacotes de evidências só são guardados (na aplicação Ficheiros no iPhone e no iPad, ou numa pasta à sua escolha no Android) ou partilhados quando assim o decidir.
       Todas as fotos, vídeos e gravações permanecem no seu dispositivo, a menos que opte por partilhá-los.
     </p>
 
@@ -1096,18 +1139,18 @@
     </p>
     <ul>
       <li>As fotos e os clips de vídeo são processados utilizando funções criptográficas de resumo (SHA-256) para gerar impressões digitais à prova de adulteração</li>
-      <li>São criadas assinaturas HMAC utilizando uma chave gerada no seu dispositivo e armazenada de forma segura no iOS Keychain</li>
+      <li>São criadas assinaturas HMAC utilizando uma chave gerada no seu dispositivo e armazenada de forma segura no iOS Keychain, no iPhone e no iPad, ou no Android Keystore, no Android</li>
       <li>Uma aprovação do cliente sela as impressões digitais de todas as fotos e de todos os clips de vídeo do trabalho</li>
       <li>Todos os dados de verificação são armazenados localmente no seu dispositivo</li>
     </ul>
     <p>
-      Este processo é realizado inteiramente no dispositivo. A chave criptográfica nunca é enviada para nós nem para qualquer serviço nosso. Se utilizar o Porta-chaves iCloud, o iOS guarda também aí uma cópia da chave, para que as assinaturas criadas num dispositivo possam continuar a ser verificadas depois de mudar para um novo. Essa cópia tem encriptação de ponta a ponta pela Apple e só está disponível nos dispositivos com sessão iniciada na sua conta Apple.
+      Este processo é realizado inteiramente no dispositivo. A chave criptográfica nunca é enviada para nós nem para qualquer serviço nosso. Se utilizar o Porta-chaves iCloud, o iOS guarda também aí uma cópia da chave, para que as assinaturas criadas num dispositivo possam continuar a ser verificadas depois de mudar para um novo. Essa cópia tem encriptação de ponta a ponta pela Apple e só está disponível nos dispositivos com sessão iniciada na sua conta Apple. No Android, a chave nunca sai do dispositivo: não é copiada para nenhum serviço na nuvem nem cópia de segurança.
     </p>
 
     <h2>8. Compras Dentro da Aplicação</h2>
     <p>
       O SiteProof oferece uma compra única para desbloquear as funcionalidades Pro.
-      Os pagamentos são processados de forma segura pela Apple através da App Store.
+      Os pagamentos são processados de forma segura pela Apple através da App Store no iPhone e no iPad, e pela Google através do Google Play no Android.
       O SiteProof não tem acesso às suas informações de pagamento.
     </p>
 
@@ -1116,7 +1159,7 @@
       O SiteProof não vende os seus dados. Para além dos dados de análises e de relatórios de falhas
       descritos na Secção 4 (processados pela Google para nos ajudar a melhorar a aplicação), o SiteProof
       não transmite os seus dados a terceiros. O seu conteúdo só é partilhado quando opta explicitamente
-      por exportar ou enviar ficheiros (por exemplo, por e-mail, AirDrop ou outras aplicações).
+      por exportar ou enviar ficheiros (por exemplo, por e-mail, AirDrop, Quick Share ou outras aplicações).
     </p>
 
     <h2>10. Eliminação de Dados</h2>
@@ -1129,8 +1172,8 @@
     </ul>
     <p>
       A eliminação da aplicação remove as fotos, os trabalhos e os restantes dados que esta armazena no seu dispositivo.
-      O iOS pode manter a chave de assinatura criptográfica da aplicação no Keychain depois de a aplicação ser eliminada;
-      a chave não contém quaisquer informações pessoais, nunca é enviada para nós e volta a ser utilizada se reinstalar o SiteProof. Se utilizar o Porta-chaves iCloud, é também guardada aí uma cópia da chave (Secção 7).
+      No iPhone e no iPad, o iOS pode manter a chave de assinatura criptográfica da aplicação no Keychain depois de a aplicação ser eliminada;
+      a chave não contém quaisquer informações pessoais, nunca é enviada para nós e volta a ser utilizada se reinstalar o SiteProof. Se utilizar o Porta-chaves iCloud, é também guardada aí uma cópia da chave (Secção 7). No Android, remover a aplicação elimina também a sua chave de assinatura; pode permanecer uma cópia das definições da aplicação na cópia de segurança da sua conta Google (Secção 3), que pode gerir nas definições de cópia de segurança do seu dispositivo.
     </p>
     <p>
       Os dados de análises e de falhas que já tenham sido enviados (Secção 4) são conservados pela Google de acordo com as
@@ -1209,10 +1252,10 @@
     <!-- ============================================================ -->
     <div id="ja">
     <h2 style="font-size: 1.4em; color: #2563eb;">日本語</h2>
-    <p class="effective-date"><strong>最終更新:</strong> 2026年11月</p>
+    <p class="effective-date"><strong>最終更新:</strong> 2026年12月</p>
 
     <p>
-      SiteProof（以下「本アプリ」）は、お客様のプライバシーを尊重するように設計されています。
+      SiteProof（以下「本アプリ」）は、iPhone、iPad、Android 向けのアプリで、お客様のプライバシーを尊重するように設計されています。
       本プライバシーポリシーは、どのような情報が収集され、どのように利用されるかについて説明するものです。
     </p>
 
@@ -1246,7 +1289,12 @@
       本アプリは、バックエンドサーバーやリモートデータベースを一切運用していません。
     </p>
     <p>
-      唯一の例外は、第7項で説明している暗号鍵（署名用の鍵）です。iCloudキーチェーンをご利用の場合、iOS はその鍵のコピーをそこにも保管します。iCloudキーチェーンは Apple のサービスであり、お客様ご自身の Apple アカウントに紐づけられ、エンドツーエンドで暗号化されています。当社はこれにアクセスできません。
+      例外は2つあり、いずれもお客様ご自身のアカウントのもとで Apple または Google が保管するものであり、当社が保管することはありません。
+      iPhone と iPad では、iCloudキーチェーンをご利用の場合、iOS は第7項で説明している暗号鍵（署名用の鍵）のコピーをそこにも保管します。iCloudキーチェーンは Apple のサービスであり、お客様ご自身の Apple アカウントに紐づけられ、エンドツーエンドで暗号化されています。当社はこれにアクセスできません。
+    </p>
+    <p>
+      Android では、お使いのデバイスのバックアップがオンの場合、Google のバックアップサービスが、お客様が入力した会社情報（名称、電話番号、メールアドレス、ウェブサイト、レポートの裏表紙）を含むアプリの設定のコピーを、お客様の Google アカウントに保管します。
+      写真、動画クリップ、ジョブ、ロゴ、署名はこのバックアップに含まれず、署名用の鍵がデバイスの外に出ることはありません。当社はこのバックアップにもアクセスできません。
     </p>
 
     <h2>4. 分析 &amp; クラッシュレポート</h2>
@@ -1260,12 +1308,12 @@
       <li>アプリ利用状況および機能操作のイベント（例えば、レポートがエクスポートされたこと）</li>
       <li>クラッシュログおよびエラー診断情報</li>
       <li>一般的なデバイスおよびソフトウェアの情報（デバイスの機種、オペレーティングシステムのバージョン、アプリのバージョン、言語、地域）</li>
-      <li>ランダムに生成された識別子（Firebase のアプリインスタンス識別子、セッションをまたいでアプリの利用状況を追跡するために SiteProof が初回起動時に生成する識別子、およびベンダー識別子（IDFV））</li>
+      <li>ランダムに生成された識別子（Firebase のアプリインスタンス識別子、セッションをまたいでアプリの利用状況を追跡するために SiteProof が初回起動時に生成する識別子、および iPhone と iPad ではベンダー識別子（IDFV））</li>
     </ul>
     <p>
       当社は、分析を通じてお客様の写真、ジョブの詳細、メモ、お客様の情報、署名、正確な位置情報を
       収集することは<strong>決してありません</strong>。これらのデータは本アプリの改善のためにのみ使用され、
-      広告には<strong>使用されません</strong>。当社は広告識別子（IDFA）を収集しません。
+      広告には<strong>使用されません</strong>。当社は広告識別子（iPhone と iPad では IDFA、Android では広告 ID）を収集しません。
     </p>
     <p><strong>分析およびクラッシュレポートに対するお客様の管理:</strong></p>
     <ul>
@@ -1288,8 +1336,8 @@
       <li>住所を自動的に入力する</li>
     </ul>
     <p>
-      位置情報を住所に変換するため、SiteProof は iOS の一部である Apple のジオコーディングサービスに座標を送信します。
-      このリクエストの Apple による取り扱いには、Apple のプライバシーポリシーが適用されます。
+      位置情報を住所に変換するため、SiteProof は、お使いのデバイスに組み込まれたジオコーディングサービスに座標を送信します。iPhone と iPad では iOS の一部である Apple のサービス、Android ではお使いのデバイスが提供するサービス（通常は Google のもの）です。
+      このリクエストのその企業による取り扱いには、その企業のプライバシーポリシーが適用されます。
       上記を除き、SiteProof がお客様の位置情報をデバイスの外部に送信または保存することはなく、位置情報が分析データに含まれることも決してありません。
       位置情報のタグ付けはアプリ内（<strong>設定 &rarr; GPS 自動タグ付け</strong>）でオフにできます。
       また、位置情報へのアクセスは、お使いのデバイスの設定からいつでも無効にできます。
@@ -1303,10 +1351,10 @@
       <li>作業前および作業後の写真を撮影し、動画クリップを録画する</li>
       <li>動画クリップに音声を録音する&mdash;マイクは、クリップを録画している間だけ使用され、音声なしで録画することも、マイクへのアクセスを許可しないこともできます</li>
       <li>作業前または作業後の写真、動画クリップ、レポートの表紙の写真、会社のロゴなど、お客様が選んだ写真や動画をインポートする&mdash;システムの写真選択画面では、お客様が選択した項目のみが共有されます</li>
-      <li>生成された画像および動画を写真ライブラリに保存する（これに必要なのは写真を追加する許可のみです）</li>
+      <li>生成された画像および動画を写真ライブラリに保存する（iPhone と iPad では、これに必要なのは写真を追加する許可のみです。Android では、ストレージへのアクセスを求めるのはバージョン 8 と 9 のみで、保存するときだけです）</li>
     </ul>
     <p>
-      PDF レポートおよび証拠パッケージは、お客様が選択した場合にのみ、「ファイル」アプリに保存されるか、共有されます。すべての写真、動画、録音は、お客様が共有することを選択しない限り、お客様のデバイス内にとどまります。
+      PDF レポートおよび証拠パッケージは、お客様が選択した場合にのみ、保存（iPhone と iPad では「ファイル」アプリ、Android ではお客様が選んだフォルダ）されるか、共有されます。すべての写真、動画、録音は、お客様が共有することを選択しない限り、お客様のデバイス内にとどまります。
     </p>
 
     <h2>7. 暗号学的証明機能</h2>
@@ -1315,18 +1363,18 @@
     </p>
     <ul>
       <li>写真と動画クリップは暗号学的ハッシュ関数（SHA-256）を用いて処理され、改ざんが検出可能な指紋が生成されます</li>
-      <li>HMAC 署名は、お客様のデバイス上で生成され、iOS キーチェーンに安全に保存された鍵を使用して作成されます</li>
+      <li>HMAC 署名は、お客様のデバイス上で生成され、iPhone と iPad では iOS キーチェーン、Android では Android Keystore に安全に保存された鍵を使用して作成されます</li>
       <li>クライアントの承認によって、案件内のすべての写真と動画クリップの指紋が封印されます</li>
       <li>すべての検証データは、お客様のデバイス内にローカルで保存されます</li>
     </ul>
     <p>
-      この処理は、すべてデバイス上で実行されます。暗号鍵が当社や当社のいかなるサービスにも送信されることは決してありません。iCloudキーチェーンをご利用の場合、iOS は鍵のコピーをそこにも保管するため、あるデバイスで作成された署名は、新しいデバイスに移行した後も確認できます。このコピーは Apple によってエンドツーエンドで暗号化され、お客様の Apple アカウントにサインインしているデバイスでのみ利用できます。
+      この処理は、すべてデバイス上で実行されます。暗号鍵が当社や当社のいかなるサービスにも送信されることは決してありません。iCloudキーチェーンをご利用の場合、iOS は鍵のコピーをそこにも保管するため、あるデバイスで作成された署名は、新しいデバイスに移行した後も確認できます。このコピーは Apple によってエンドツーエンドで暗号化され、お客様の Apple アカウントにサインインしているデバイスでのみ利用できます。Android では、鍵がデバイスの外に出ることはなく、いかなるクラウドサービスやバックアップにもコピーされません。
     </p>
 
     <h2>8. アプリ内課金</h2>
     <p>
       SiteProof は、Pro 機能を解放するための1回限りの購入を提供しています。
-      お支払いは、App Store を通じて Apple により安全に処理されます。
+      お支払いは、iPhone と iPad では App Store を通じて Apple により、Android では Google Play を通じて Google により、安全に処理されます。
       SiteProof がお客様の支払い情報にアクセスすることはありません。
     </p>
 
@@ -1335,7 +1383,7 @@
       SiteProof は、お客様のデータを販売しません。第4項に記載された分析およびクラッシュレポート
       データ（本アプリの改善を支援するために Google が処理します）を除き、SiteProof がお客様のデータを
       第三者に送信することはありません。お客様のコンテンツは、お客様がファイルのエクスポートまたは送信を
-      明示的に選択した場合（例えば、メール、AirDrop、その他のアプリを通じて）にのみ共有されます。
+      明示的に選択した場合（例えば、メール、AirDrop、Quick Share、その他のアプリを通じて）にのみ共有されます。
     </p>
 
     <h2>10. データの削除</h2>
@@ -1348,8 +1396,8 @@
     </ul>
     <p>
       アプリを削除すると、アプリがお客様のデバイスに保存している写真、ジョブ、その他のデータが削除されます。
-      iOS は、アプリの削除後も、アプリの署名用暗号鍵をキーチェーンに保持する場合があります。
-      この鍵には個人情報は含まれず、当社に送信されることは決してなく、SiteProof を再インストールした場合には再び使用されます。iCloudキーチェーンをご利用の場合は、鍵のコピーもそこに保管されます（第7項）。
+      iPhone と iPad では、iOS は、アプリの削除後も、アプリの署名用暗号鍵をキーチェーンに保持する場合があります。
+      この鍵には個人情報は含まれず、当社に送信されることは決してなく、SiteProof を再インストールした場合には再び使用されます。iCloudキーチェーンをご利用の場合は、鍵のコピーもそこに保管されます（第7項）。Android では、アプリを削除すると署名用の鍵も削除されます。アプリの設定のコピーが Google アカウントのバックアップに残る場合があり（第3項）、これはお使いのデバイスのバックアップ設定で管理できます。
     </p>
     <p>
       すでに送信された分析データおよびクラッシュデータ（第4項）は、Firebase のデータ保持設定に従って Google により保持されます。
@@ -1426,10 +1474,10 @@
     <!-- ============================================================ -->
     <div id="pl">
     <h2 style="font-size: 1.4em; color: #2563eb;">Polski</h2>
-    <p class="effective-date"><strong>Ostatnia aktualizacja:</strong> Listopad 2026</p>
+    <p class="effective-date"><strong>Ostatnia aktualizacja:</strong> Grudzień 2026</p>
 
     <p>
-      SiteProof („aplikacja") została zaprojektowana z poszanowaniem Państwa prywatności.
+      SiteProof („aplikacja"), przeznaczona na iPhone'a, iPada i Androida, została zaprojektowana z poszanowaniem Państwa prywatności.
       Niniejsza Polityka prywatności wyjaśnia, jakie informacje są zbierane oraz w jaki sposób są wykorzystywane.
     </p>
 
@@ -1463,7 +1511,10 @@
       Aplikacja nie obsługuje żadnych serwerów zaplecza ani zdalnych baz danych.
     </p>
     <p>
-      Jedynym wyjątkiem jest klucz podpisu kryptograficznego opisany w Sekcji 7: jeśli Państwo korzystają z Pęku kluczy iCloud, system iOS przechowuje tam również kopię tego klucza. Pęk kluczy iCloud to usługa firmy Apple, powiązana z Państwa własnym kontem Apple i szyfrowana metodą end-to-end. Nie mamy do niej dostępu.
+      Są dwa wyjątki, w obu przypadkach kopię przechowuje Apple lub Google na Państwa własnym koncie, nigdy my. Na iPhonie i iPadzie, jeśli Państwo korzystają z Pęku kluczy iCloud, system iOS przechowuje tam również kopię klucza podpisu kryptograficznego opisanego w Sekcji 7. Pęk kluczy iCloud to usługa firmy Apple, powiązana z Państwa własnym kontem Apple i szyfrowana metodą end-to-end. Nie mamy do niej dostępu.
+    </p>
+    <p>
+      Na Androidzie, jeśli kopia zapasowa urządzenia jest włączona, usługa kopii zapasowych Google przechowuje na Państwa koncie Google kopię ustawień aplikacji, w tym wprowadzonych przez Państwa danych firmy (nazwa, telefon, e-mail, strona internetowa oraz ostatnia strona raportu). Zdjęcia, klipy filmowe, zlecenia, logo i podpisy nie są objęte tą kopią zapasową, a klucz podpisu nigdy nie opuszcza urządzenia. Do tej kopii zapasowej również nie mamy dostępu.
     </p>
 
     <h2>4. Analityka i raportowanie awarii</h2>
@@ -1477,12 +1528,12 @@
       <li>Zdarzenia dotyczące użytkowania aplikacji i interakcji z funkcjami (na przykład fakt wyeksportowania raportu)</li>
       <li>Dzienniki awarii i diagnostyka błędów</li>
       <li>Ogólne informacje o urządzeniu i oprogramowaniu (model urządzenia, wersja systemu operacyjnego, wersja aplikacji, język i region)</li>
-      <li>Losowo wygenerowane identyfikatory: identyfikator instancji aplikacji Firebase, identyfikator tworzony przez SiteProof przy pierwszym uruchomieniu w celu śledzenia korzystania z aplikacji w kolejnych sesjach oraz identyfikator dostawcy (IDFV)</li>
+      <li>Losowo wygenerowane identyfikatory: identyfikator instancji aplikacji Firebase, identyfikator tworzony przez SiteProof przy pierwszym uruchomieniu w celu śledzenia korzystania z aplikacji w kolejnych sesjach oraz, na iPhonie i iPadzie, identyfikator dostawcy (IDFV)</li>
     </ul>
     <p>
       <strong>Nigdy</strong> nie zbieramy za pośrednictwem analityki Państwa zdjęć, szczegółów zleceń, notatek, informacji o klientach, podpisów
       ani dokładnej lokalizacji. Dane te są wykorzystywane wyłącznie do ulepszania aplikacji i
-      <strong>nie</strong> są wykorzystywane do celów reklamowych; nie zbieramy identyfikatora reklamowego (IDFA).
+      <strong>nie</strong> są wykorzystywane do celów reklamowych; nie zbieramy identyfikatora reklamowego (IDFA na iPhonie i iPadzie lub identyfikatora reklamowego na Androidzie).
     </p>
     <p><strong>Państwa kontrola nad analityką i raportowaniem awarii:</strong></p>
     <ul>
@@ -1505,8 +1556,8 @@
       <li>Automatycznie uzupełniać adresy</li>
     </ul>
     <p>
-      Aby zamienić lokalizację na adres pocztowy, SiteProof przesyła współrzędne do usługi geokodowania Apple, która jest
-      częścią systemu iOS; przetwarzanie tego żądania przez Apple podlega Polityce prywatności Apple.
+      Aby zamienić lokalizację na adres pocztowy, SiteProof przesyła współrzędne do usługi geokodowania wbudowanej w Państwa urządzenie: na iPhonie i iPadzie jest to usługa Apple, która jest
+      częścią systemu iOS; na Androidzie usługa udostępniana przez urządzenie, zazwyczaj Google. Przetwarzanie tego żądania przez tę firmę podlega jej własnej polityce prywatności.
       Z wyjątkiem tego przypadku SiteProof nie przesyła ani nie przechowuje Państwa lokalizacji poza urządzeniem,
       a lokalizacja nigdy nie jest uwzględniana w danych analitycznych.
       Oznaczanie lokalizacji można wyłączyć w aplikacji (<strong>Ustawienia &rarr; Automatyczne tagowanie GPS</strong>)
@@ -1521,10 +1572,10 @@
       <li>Rejestrować zdjęcia przed i po oraz nagrywać klipy filmowe</li>
       <li>Nagrywać dźwięk wraz z klipami filmowymi &mdash; mikrofon jest używany wyłącznie podczas nagrywania klipu, a nagrywać można też bez dźwięku lub nie udzielać dostępu do mikrofonu</li>
       <li>Importować wybrane przez Państwa zdjęcia i filmy, takie jak zdjęcie przed lub po, klip filmowy, zdjęcie okładki raportu lub logo Państwa firmy &mdash; systemowe narzędzie wyboru zdjęć udostępnia wyłącznie elementy zaznaczone przez Państwa</li>
-      <li>Zapisywać wygenerowane obrazy i filmy w bibliotece zdjęć (wymaga to wyłącznie uprawnienia do dodawania zdjęć)</li>
+      <li>Zapisywać wygenerowane obrazy i filmy w bibliotece zdjęć (na iPhonie i iPadzie wymaga to wyłącznie uprawnienia do dodawania zdjęć; na Androidzie dostępu do pamięci wymagają tylko wersje 8 i 9, i to wyłącznie podczas zapisywania)</li>
     </ul>
     <p>
-      Raporty PDF i pakiety dowodowe są zapisywane w aplikacji Pliki lub udostępniane wyłącznie wtedy, gdy Państwo tak zdecydują. Wszystkie zdjęcia, filmy i nagrania pozostają na Państwa urządzeniu, chyba że zdecydują się Państwo je udostępnić.
+      Raporty PDF i pakiety dowodowe są zapisywane (w aplikacji Pliki na iPhonie i iPadzie lub w wybranym przez Państwa folderze na Androidzie) lub udostępniane wyłącznie wtedy, gdy Państwo tak zdecydują. Wszystkie zdjęcia, filmy i nagrania pozostają na Państwa urządzeniu, chyba że zdecydują się Państwo je udostępnić.
     </p>
 
     <h2>7. Funkcje dowodu kryptograficznego</h2>
@@ -1533,18 +1584,18 @@
     </p>
     <ul>
       <li>Zdjęcia i klipy filmowe są przetwarzane za pomocą kryptograficznych funkcji skrótu (SHA-256) w celu wygenerowania odpornych na manipulacje odcisków cyfrowych</li>
-      <li>Podpisy HMAC są tworzone przy użyciu klucza wygenerowanego na Państwa urządzeniu i bezpiecznie przechowywanego w Pęku kluczy iOS</li>
+      <li>Podpisy HMAC są tworzone przy użyciu klucza wygenerowanego na Państwa urządzeniu i bezpiecznie przechowywanego w Pęku kluczy iOS na iPhonie i iPadzie lub w Android Keystore na Androidzie</li>
       <li>Akceptacja klienta pieczętuje odciski wszystkich zdjęć i klipów filmowych w zleceniu</li>
       <li>Wszystkie dane weryfikacyjne są przechowywane lokalnie na Państwa urządzeniu</li>
     </ul>
     <p>
-      Proces ten odbywa się w całości na urządzeniu. Klucz kryptograficzny nigdy nie jest wysyłany do nas ani do żadnej z naszych usług. Jeśli Państwo korzystają z Pęku kluczy iCloud, system iOS przechowuje tam również kopię klucza, aby podpisy utworzone na jednym urządzeniu można było nadal sprawdzać po przejściu na nowe. Kopia ta jest szyfrowana przez Apple metodą end-to-end i dostępna wyłącznie na urządzeniach zalogowanych na Państwa konto Apple.
+      Proces ten odbywa się w całości na urządzeniu. Klucz kryptograficzny nigdy nie jest wysyłany do nas ani do żadnej z naszych usług. Jeśli Państwo korzystają z Pęku kluczy iCloud, system iOS przechowuje tam również kopię klucza, aby podpisy utworzone na jednym urządzeniu można było nadal sprawdzać po przejściu na nowe. Kopia ta jest szyfrowana przez Apple metodą end-to-end i dostępna wyłącznie na urządzeniach zalogowanych na Państwa konto Apple. Na Androidzie klucz nigdy nie opuszcza urządzenia: nie jest kopiowany do żadnej usługi chmurowej ani kopii zapasowej.
     </p>
 
     <h2>8. Zakupy w aplikacji</h2>
     <p>
       SiteProof oferuje jednorazowy zakup odblokowujący funkcje Pro.
-      Płatności są bezpiecznie przetwarzane przez Apple za pośrednictwem App Store.
+      Płatności są bezpiecznie przetwarzane przez Apple za pośrednictwem App Store na iPhonie i iPadzie oraz przez Google za pośrednictwem Google Play na Androidzie.
       SiteProof nie ma dostępu do Państwa danych płatniczych.
     </p>
 
@@ -1553,7 +1604,7 @@
       SiteProof nie sprzedaje Państwa danych. Poza danymi analitycznymi i danymi raportowania awarii
       opisanymi w Sekcji 4 (przetwarzanymi przez Google w celu ulepszania aplikacji), SiteProof nie
       przesyła Państwa danych podmiotom trzecim. Państwa treści są udostępniane wyłącznie wtedy, gdy w sposób wyraźny
-      zdecydują się Państwo wyeksportować lub wysłać pliki (np. za pośrednictwem e-maila, AirDrop lub innych aplikacji).
+      zdecydują się Państwo wyeksportować lub wysłać pliki (np. za pośrednictwem e-maila, AirDrop, Quick Share lub innych aplikacji).
     </p>
 
     <h2>10. Usuwanie danych</h2>
@@ -1566,8 +1617,8 @@
     </ul>
     <p>
       Usunięcie aplikacji powoduje usunięcie zdjęć, zleceń i innych danych, które aplikacja przechowuje na Państwa urządzeniu.
-      System iOS może zachować kryptograficzny klucz podpisu aplikacji w Pęku kluczy po jej usunięciu; klucz ten nie zawiera
-      żadnych danych osobowych, nigdy nie jest wysyłany do nas i jest wykorzystywany ponownie w przypadku ponownej instalacji SiteProof. Jeśli Państwo korzystają z Pęku kluczy iCloud, kopia klucza jest tam również przechowywana (Sekcja 7).
+      Na iPhonie i iPadzie system iOS może zachować kryptograficzny klucz podpisu aplikacji w Pęku kluczy po jej usunięciu; klucz ten nie zawiera
+      żadnych danych osobowych, nigdy nie jest wysyłany do nas i jest wykorzystywany ponownie w przypadku ponownej instalacji SiteProof. Jeśli Państwo korzystają z Pęku kluczy iCloud, kopia klucza jest tam również przechowywana (Sekcja 7). Na Androidzie usunięcie aplikacji powoduje też usunięcie jej klucza podpisu; kopia ustawień aplikacji może pozostać w kopii zapasowej Państwa konta Google (Sekcja 3), którą można zarządzać w ustawieniach kopii zapasowej urządzenia.
     </p>
     <p>
       Dane analityczne i dane o awariach, które zostały już przesłane (Sekcja 4), są przechowywane przez Google zgodnie
@@ -1647,10 +1698,10 @@
     <!-- ============================================================ -->
     <div id="ru">
     <h2 style="font-size: 1.4em; color: #2563eb;">Русский</h2>
-    <p class="effective-date"><strong>Последнее обновление:</strong> Ноябрь 2026</p>
+    <p class="effective-date"><strong>Последнее обновление:</strong> Декабрь 2026</p>
 
     <p>
-      SiteProof («приложение») создан с уважением к Вашей конфиденциальности.
+      SiteProof («приложение») для iPhone, iPad и Android создан с уважением к Вашей конфиденциальности.
       Настоящая Политика конфиденциальности объясняет, какая информация собирается и как она используется.
     </p>
 
@@ -1684,7 +1735,10 @@
       Приложение не использует никаких серверных систем или удалённых баз данных.
     </p>
     <p>
-      Единственное исключение — криптографический ключ подписи, описанный в Разделе 7: если Вы используете Связку ключей iCloud, iOS также хранит там копию этого ключа. Связка ключей iCloud — это сервис Apple, привязанный к Вашей собственной учётной записи Apple и использующий сквозное шифрование. У нас нет к ней доступа.
+      Есть два исключения, в обоих случаях копию хранит Apple или Google в Вашей собственной учётной записи, но не мы. На iPhone и iPad, если Вы используете Связку ключей iCloud, iOS также хранит там копию криптографического ключа подписи, описанного в Разделе 7. Связка ключей iCloud — это сервис Apple, привязанный к Вашей собственной учётной записи Apple и использующий сквозное шифрование. У нас нет к ней доступа.
+    </p>
+    <p>
+      На Android, если резервное копирование устройства включено, служба резервного копирования Google хранит в Вашем аккаунте Google копию настроек приложения, включая введённые Вами данные компании (название, телефон, адрес электронной почты, веб-сайт и последняя страница Вашего отчёта). Фотографии, видеоклипы, работы, логотип и подписи в эту резервную копию не входят, а ключ подписи никогда не покидает устройство. К этой резервной копии у нас тоже нет доступа.
     </p>
 
     <h2>4. Аналитика и отчёты о сбоях</h2>
@@ -1698,12 +1752,12 @@
       <li>События использования приложения и взаимодействия с функциями (например, что отчёт был экспортирован)</li>
       <li>Журналы сбоев и диагностика ошибок</li>
       <li>Общие сведения об устройстве и программном обеспечении (модель устройства, версия операционной системы, версия приложения, язык и регион)</li>
-      <li>Случайно сгенерированные идентификаторы: идентификатор экземпляра приложения Firebase, идентификатор, который SiteProof создаёт при первом запуске для отслеживания использования приложения между сессиями, и идентификатор поставщика (IDFV)</li>
+      <li>Случайно сгенерированные идентификаторы: идентификатор экземпляра приложения Firebase, идентификатор, который SiteProof создаёт при первом запуске для отслеживания использования приложения между сессиями, и, на iPhone и iPad, идентификатор поставщика (IDFV)</li>
     </ul>
     <p>
       Мы <strong>никогда</strong> не собираем через аналитику Ваши фотографии, сведения о работах, заметки, информацию о клиентах, подписи
       или точное местоположение. Эти данные используются исключительно для улучшения приложения и
-      <strong>не</strong> используются для рекламы; мы не собираем рекламный идентификатор (IDFA).
+      <strong>не</strong> используются для рекламы; мы не собираем рекламный идентификатор (IDFA на iPhone и iPad или рекламный идентификатор на Android).
     </p>
     <p><strong>Ваш контроль над аналитикой и отчётами о сбоях:</strong></p>
     <ul>
@@ -1726,8 +1780,8 @@
       <li>Автоматически заполнять адреса</li>
     </ul>
     <p>
-      Чтобы преобразовать местоположение в адрес, SiteProof отправляет координаты в службу геокодирования Apple, которая
-      является частью iOS; на обработку этого запроса компанией Apple распространяется Политика конфиденциальности Apple.
+      Чтобы преобразовать местоположение в адрес, SiteProof отправляет координаты во встроенную в Ваше устройство службу геокодирования: на iPhone и iPad — службу Apple, которая
+      является частью iOS; на Android — службу, которую предоставляет Ваше устройство, обычно Google. На обработку этого запроса этой компанией распространяется её собственная политика конфиденциальности.
       В остальных случаях SiteProof не передаёт и не хранит данные о Вашем местоположении за пределами Вашего устройства,
       а местоположение никогда не включается в данные аналитики.
       Вы можете отключить добавление меток местоположения в приложении (<strong>«Настройки &rarr; Автоматическая GPS-метка»</strong>)
@@ -1742,10 +1796,10 @@
       <li>Снимать фотографии «до» и «после» и записывать видеоклипы</li>
       <li>Записывать звук вместе с видеоклипами &mdash; микрофон используется только во время записи клипа, и Вы можете записывать без звука или не разрешать доступ к микрофону</li>
       <li>Импортировать фотографии и видео по Вашему выбору (например, фотографию «до» или «после», видеоклип, фото обложки отчёта или логотип Вашей компании) &mdash; системное окно выбора фотографий предоставляет только те материалы, которые Вы выбрали</li>
-      <li>Сохранять созданные изображения и видео в медиатеку (для этого требуется только разрешение на добавление фотографий)</li>
+      <li>Сохранять созданные изображения и видео в медиатеку (на iPhone и iPad для этого требуется только разрешение на добавление фотографий; на Android доступ к хранилищу запрашивают только версии 8 и 9, и только при сохранении)</li>
     </ul>
     <p>
-      Сохранение PDF-отчётов и пакетов доказательств в приложение «Файлы» или их передача происходят только по Вашему выбору. Все фотографии, видео и записи остаются на Вашем устройстве, если только Вы не решите ими поделиться.
+      Сохранение PDF-отчётов и пакетов доказательств (в приложение «Файлы» на iPhone и iPad или в выбранную Вами папку на Android) или их передача происходят только по Вашему выбору. Все фотографии, видео и записи остаются на Вашем устройстве, если только Вы не решите ими поделиться.
     </p>
 
     <h2>7. Функции криптографического доказательства</h2>
@@ -1754,18 +1808,18 @@
     </p>
     <ul>
       <li>Фотографии и видеоклипы обрабатываются с помощью криптографических хеш-функций (SHA-256) для создания отпечатков с защитой от подделки</li>
-      <li>Подписи HMAC создаются с использованием ключа, созданного на Вашем устройстве и надёжно хранящегося в Связке ключей iOS</li>
+      <li>Подписи HMAC создаются с использованием ключа, созданного на Вашем устройстве и надёжно хранящегося в Связке ключей iOS на iPhone и iPad или в Android Keystore на Android</li>
       <li>Одобрение клиента заверяет отпечатки всех фотографий и видеоклипов проекта</li>
       <li>Все данные проверки хранятся локально на Вашем устройстве</li>
     </ul>
     <p>
-      Этот процесс полностью выполняется на устройстве. Криптографический ключ никогда не отправляется нам или какому-либо из наших сервисов. Если Вы используете Связку ключей iCloud, iOS также хранит там копию ключа, чтобы подписи, созданные на одном устройстве, можно было проверить и после перехода на новое. Эта копия защищена сквозным шифрованием Apple и доступна только на устройствах, выполнивших вход в Вашу учётную запись Apple.
+      Этот процесс полностью выполняется на устройстве. Криптографический ключ никогда не отправляется нам или какому-либо из наших сервисов. Если Вы используете Связку ключей iCloud, iOS также хранит там копию ключа, чтобы подписи, созданные на одном устройстве, можно было проверить и после перехода на новое. Эта копия защищена сквозным шифрованием Apple и доступна только на устройствах, выполнивших вход в Вашу учётную запись Apple. На Android ключ никогда не покидает устройство: он не копируется ни в какое облачное хранилище или резервную копию.
     </p>
 
     <h2>8. Покупки внутри приложения</h2>
     <p>
       SiteProof предлагает единоразовую покупку для разблокировки функций Pro.
-      Платежи безопасно обрабатываются компанией Apple через App Store.
+      Платежи безопасно обрабатываются компанией Apple через App Store на iPhone и iPad и компанией Google через Google Play на Android.
       SiteProof не имеет доступа к Вашей платёжной информации.
     </p>
 
@@ -1774,7 +1828,7 @@
       SiteProof не продаёт Ваши данные. За исключением аналитики и данных отчётов о сбоях,
       описанных в Разделе 4 (обрабатываемых компанией Google, чтобы помочь нам улучшать приложение), SiteProof
       не передаёт Ваши данные третьим сторонам. Ваш контент передаётся только тогда, когда Вы явно
-      решаете экспортировать или отправить файлы (например, по электронной почте, через AirDrop или другие приложения).
+      решаете экспортировать или отправить файлы (например, по электронной почте, через AirDrop, Quick Share или другие приложения).
     </p>
 
     <h2>10. Удаление данных</h2>
@@ -1787,8 +1841,8 @@
     </ul>
     <p>
       Удаление приложения приводит к удалению фотографий, работ и других данных, которые оно хранит на Вашем устройстве.
-      iOS может сохранить криптографический ключ подписи приложения в Связке ключей и после удаления самого приложения;
-      этот ключ не содержит личной информации, никогда не отправляется нам и используется снова, если Вы повторно установите SiteProof. Если Вы используете Связку ключей iCloud, там также хранится копия ключа (Раздел 7).
+      На iPhone и iPad iOS может сохранить криптографический ключ подписи приложения в Связке ключей и после удаления самого приложения;
+      этот ключ не содержит личной информации, никогда не отправляется нам и используется снова, если Вы повторно установите SiteProof. Если Вы используете Связку ключей iCloud, там также хранится копия ключа (Раздел 7). На Android удаление приложения также удаляет его ключ подписи; копия настроек приложения может остаться в резервной копии Вашего аккаунта Google (Раздел 3), которой можно управлять в настройках резервного копирования устройства.
     </p>
     <p>
       Уже отправленные данные аналитики и данные о сбоях (Раздел 4) хранятся компанией Google в соответствии с настройками
@@ -1866,10 +1920,10 @@
     <!-- ============================================================ -->
     <div id="id">
     <h2 style="font-size: 1.4em; color: #2563eb;">Bahasa Indonesia</h2>
-    <p class="effective-date"><strong>Terakhir diperbarui:</strong> November 2026</p>
+    <p class="effective-date"><strong>Terakhir diperbarui:</strong> Desember 2026</p>
 
     <p>
-      SiteProof ("aplikasi") dirancang untuk menghormati privasi Anda.
+      SiteProof ("aplikasi"), untuk iPhone, iPad, dan Android, dirancang untuk menghormati privasi Anda.
       Kebijakan Privasi ini menjelaskan informasi apa yang dikumpulkan dan bagaimana informasi tersebut digunakan.
     </p>
 
@@ -1903,7 +1957,10 @@
       Aplikasi ini tidak mengoperasikan server backend atau basis data jarak jauh mana pun.
     </p>
     <p>
-      Satu-satunya pengecualian adalah kunci penandatanganan kriptografis yang dijelaskan di Bagian 7: jika Anda menggunakan Rantai Kunci iCloud, iOS juga menyimpan salinan kunci tersebut di sana. Rantai Kunci iCloud adalah layanan Apple, terkait dengan Akun Apple Anda sendiri dan dienkripsi secara ujung ke ujung. Kami tidak memiliki akses ke sana.
+      Ada dua pengecualian, keduanya disimpan oleh Apple atau Google di bawah akun Anda sendiri, bukan oleh kami. Di iPhone dan iPad, jika Anda menggunakan Rantai Kunci iCloud, iOS juga menyimpan di sana salinan kunci penandatanganan kriptografis yang dijelaskan di Bagian 7. Rantai Kunci iCloud adalah layanan Apple, terkait dengan Akun Apple Anda sendiri dan dienkripsi secara ujung ke ujung. Kami tidak memiliki akses ke sana.
+    </p>
+    <p>
+      Di Android, jika pencadangan perangkat Anda aktif, layanan pencadangan Google menyimpan salinan pengaturan aplikasi di Akun Google Anda, termasuk detail perusahaan yang Anda masukkan (nama, telepon, email, situs web, dan sampul belakang laporan Anda). Foto, klip video, pekerjaan, logo, dan tanda tangan Anda tidak disertakan dalam pencadangan itu, dan kunci penandatanganan tidak pernah meninggalkan perangkat. Kami juga tidak memiliki akses ke pencadangan tersebut.
     </p>
 
     <h2>4. Analitik &amp; Pelaporan Kerusakan</h2>
@@ -1917,12 +1974,12 @@
       <li>Peristiwa penggunaan aplikasi dan interaksi fitur (misalnya, bahwa sebuah laporan telah diekspor)</li>
       <li>Log kerusakan dan diagnostik kesalahan</li>
       <li>Informasi umum perangkat dan perangkat lunak (model perangkat, versi sistem operasi, versi aplikasi, bahasa, dan wilayah)</li>
-      <li>Pengidentifikasi yang dihasilkan secara acak: pengidentifikasi instans aplikasi Firebase, pengidentifikasi yang dibuat SiteProof saat pertama kali diluncurkan untuk mengikuti penggunaan aplikasi lintas sesi, dan Identifier for Vendor (IDFV)</li>
+      <li>Pengidentifikasi yang dihasilkan secara acak: pengidentifikasi instans aplikasi Firebase, pengidentifikasi yang dibuat SiteProof saat pertama kali diluncurkan untuk mengikuti penggunaan aplikasi lintas sesi, dan, di iPhone dan iPad, Identifier for Vendor (IDFV)</li>
     </ul>
     <p>
       Kami <strong>tidak pernah</strong> mengumpulkan foto, detail pekerjaan, catatan, informasi klien, tanda tangan,
       atau lokasi presisi Anda melalui analitik. Data ini hanya digunakan untuk menyempurnakan aplikasi dan
-      <strong>tidak</strong> digunakan untuk iklan; kami tidak mengumpulkan pengidentifikasi iklan (IDFA).
+      <strong>tidak</strong> digunakan untuk iklan; kami tidak mengumpulkan pengidentifikasi iklan (IDFA di iPhone dan iPad, atau ID iklan di Android).
     </p>
     <p><strong>Kendali Anda atas analitik dan pelaporan kerusakan:</strong></p>
     <ul>
@@ -1945,8 +2002,8 @@
       <li>Mengisi alamat secara otomatis</li>
     </ul>
     <p>
-      Untuk mengubah lokasi menjadi alamat jalan, SiteProof mengirimkan koordinat ke layanan geocoding Apple, yang merupakan
-      bagian dari iOS; penanganan permintaan tersebut oleh Apple tunduk pada Kebijakan Privasi Apple. Selain untuk keperluan
+      Untuk mengubah lokasi menjadi alamat jalan, SiteProof mengirimkan koordinat ke layanan geocoding yang tertanam di perangkat Anda: di iPhone dan iPad, layanan Apple, yang merupakan
+      bagian dari iOS; di Android, layanan yang disediakan perangkat Anda, biasanya milik Google. Penanganan permintaan tersebut oleh perusahaan itu tunduk pada kebijakan privasinya sendiri. Selain untuk keperluan
       tersebut, SiteProof tidak mengirimkan atau menyimpan lokasi Anda di luar perangkat Anda, dan lokasi tidak pernah
       disertakan dalam analitik.
       Anda dapat menonaktifkan penandaan lokasi di aplikasi (<strong>Pengaturan &rarr; Penandaan GPS otomatis</strong>)
@@ -1961,10 +2018,10 @@
       <li>Mengambil foto sebelum dan sesudah serta merekam klip video</li>
       <li>Merekam suara bersama klip video Anda &mdash; mikrofon hanya digunakan saat Anda merekam klip, dan Anda dapat merekam tanpa suara atau menolak akses mikrofon</li>
       <li>Mengimpor foto dan video yang Anda pilih, seperti foto sebelum atau sesudah, klip video, foto sampul laporan, atau logo perusahaan Anda &mdash; pemilih foto sistem hanya membagikan item yang Anda pilih</li>
-      <li>Menyimpan gambar dan video yang dibuat ke pustaka foto Anda (ini hanya memerlukan izin untuk menambahkan foto)</li>
+      <li>Menyimpan gambar dan video yang dibuat ke pustaka foto Anda (di iPhone dan iPad ini hanya memerlukan izin untuk menambahkan foto; di Android, hanya versi 8 dan 9 yang meminta akses penyimpanan, dan hanya saat Anda menyimpan)</li>
     </ul>
     <p>
-      Laporan PDF dan paket bukti hanya disimpan ke aplikasi File atau dibagikan jika Anda memilih untuk melakukannya.
+      Laporan PDF dan paket bukti hanya disimpan (ke aplikasi File di iPhone dan iPad, atau ke folder yang Anda pilih di Android) atau dibagikan jika Anda memilih untuk melakukannya.
       Semua foto, video, dan rekaman tetap berada di perangkat Anda kecuali Anda memilih untuk membagikannya.
     </p>
 
@@ -1974,18 +2031,18 @@
     </p>
     <ul>
       <li>Foto dan klip video diproses menggunakan fungsi hash kriptografis (SHA-256) untuk menghasilkan sidik jari yang menunjukkan bukti perubahan</li>
-      <li>Tanda tangan HMAC dibuat menggunakan kunci yang dibuat di perangkat Anda dan disimpan dengan aman di iOS Keychain</li>
+      <li>Tanda tangan HMAC dibuat menggunakan kunci yang dibuat di perangkat Anda dan disimpan dengan aman di iOS Keychain di iPhone dan iPad, atau di Android Keystore di Android</li>
       <li>Persetujuan klien menyegel sidik jari setiap foto dan klip video dalam pekerjaan tersebut</li>
       <li>Semua data verifikasi disimpan secara lokal di perangkat Anda</li>
     </ul>
     <p>
-      Proses ini dilakukan sepenuhnya di perangkat. Kunci kriptografis tidak pernah dikirim kepada kami atau ke layanan mana pun milik kami. Jika Anda menggunakan Rantai Kunci iCloud, iOS juga menyimpan salinan kunci tersebut di sana, sehingga tanda tangan yang dibuat di satu perangkat tetap dapat diperiksa setelah Anda pindah ke perangkat baru. Salinan itu dienkripsi secara ujung ke ujung oleh Apple dan hanya tersedia di perangkat yang masuk ke Akun Apple Anda.
+      Proses ini dilakukan sepenuhnya di perangkat. Kunci kriptografis tidak pernah dikirim kepada kami atau ke layanan mana pun milik kami. Jika Anda menggunakan Rantai Kunci iCloud, iOS juga menyimpan salinan kunci tersebut di sana, sehingga tanda tangan yang dibuat di satu perangkat tetap dapat diperiksa setelah Anda pindah ke perangkat baru. Salinan itu dienkripsi secara ujung ke ujung oleh Apple dan hanya tersedia di perangkat yang masuk ke Akun Apple Anda. Di Android, kunci tidak pernah meninggalkan perangkat: kunci tidak disalin ke layanan awan atau pencadangan mana pun.
     </p>
 
     <h2>8. Pembelian Dalam Aplikasi</h2>
     <p>
       SiteProof menawarkan pembelian satu kali untuk membuka fitur Pro.
-      Pembayaran diproses dengan aman oleh Apple melalui App Store.
+      Pembayaran diproses dengan aman oleh Apple melalui App Store di iPhone dan iPad, dan oleh Google melalui Google Play di Android.
       SiteProof tidak memiliki akses ke informasi pembayaran Anda.
     </p>
 
@@ -1994,7 +2051,7 @@
       SiteProof tidak menjual data Anda. Selain data analitik dan pelaporan kerusakan
       yang dijelaskan dalam Bagian 4 (diproses oleh Google untuk membantu kami menyempurnakan aplikasi), SiteProof
       tidak mengirimkan data Anda kepada pihak ketiga. Konten Anda hanya dibagikan saat Anda secara eksplisit
-      memilih untuk mengekspor atau mengirim berkas (mis., melalui email, AirDrop, atau aplikasi lain).
+      memilih untuk mengekspor atau mengirim berkas (mis., melalui email, AirDrop, Quick Share, atau aplikasi lain).
     </p>
 
     <h2>10. Penghapusan Data</h2>
@@ -2007,8 +2064,8 @@
     </ul>
     <p>
       Menghapus aplikasi akan menghapus foto, pekerjaan, dan data lain yang disimpannya di perangkat Anda.
-      iOS mungkin tetap menyimpan kunci penandatanganan kriptografis aplikasi di Keychain setelah aplikasi dihapus;
-      kunci tersebut tidak berisi informasi pribadi, tidak pernah dikirim kepada kami, dan akan digunakan kembali jika Anda menginstal ulang SiteProof. Jika Anda menggunakan Rantai Kunci iCloud, salinan kunci juga disimpan di sana (Bagian 7).
+      Di iPhone dan iPad, iOS mungkin tetap menyimpan kunci penandatanganan kriptografis aplikasi di Keychain setelah aplikasi dihapus;
+      kunci tersebut tidak berisi informasi pribadi, tidak pernah dikirim kepada kami, dan akan digunakan kembali jika Anda menginstal ulang SiteProof. Jika Anda menggunakan Rantai Kunci iCloud, salinan kunci juga disimpan di sana (Bagian 7). Di Android, menghapus aplikasi juga menghapus kunci penandatangannya; salinan pengaturan aplikasi mungkin tetap ada di pencadangan Akun Google Anda (Bagian 3), yang dapat Anda kelola di pengaturan pencadangan perangkat Anda.
     </p>
     <p>
       Data analitik dan kerusakan yang telah dikirim (Bagian 4) disimpan oleh Google sesuai dengan pengaturan retensi data
@@ -2086,10 +2143,10 @@
     <!-- ============================================================ -->
     <div id="fil">
     <h2 style="font-size: 1.4em; color: #2563eb;">Filipino</h2>
-    <p class="effective-date"><strong>Huling na-update:</strong> Nobyembre 2026</p>
+    <p class="effective-date"><strong>Huling na-update:</strong> Disyembre 2026</p>
 
     <p>
-      Ang SiteProof ("ang app") ay idinisenyo upang igalang ang iyong privacy.
+      Ang SiteProof ("ang app"), para sa iPhone, iPad, at Android, ay idinisenyo upang igalang ang iyong privacy.
       Ipinapaliwanag ng Patakaran sa Privacy na ito kung anong impormasyon ang nangangalap at kung paano ito ginagamit.
     </p>
 
@@ -2123,7 +2180,10 @@
       Hindi nagpapatakbo ang app ng anumang backend server o remote database.
     </p>
     <p>
-      Ang nag-iisang eksepsyon ay ang cryptographic signing key na inilarawan sa Seksyon 7: kung gumagamit ka ng iCloud Keychain, nagtatago rin ang iOS ng kopya ng key na iyon doon. Ang iCloud Keychain ay serbisyo ng Apple, naka-link sa sarili mong Apple Account at end-to-end encrypted. Wala kaming access dito.
+      Mayroong dalawang eksepsyon, parehong itinatago ng Apple o Google sa ilalim ng sarili mong account, hindi namin. Sa iPhone at iPad, kung gumagamit ka ng iCloud Keychain, nagtatago rin ang iOS roon ng kopya ng cryptographic signing key na inilarawan sa Seksyon 7. Ang iCloud Keychain ay serbisyo ng Apple, naka-link sa sarili mong Apple Account at end-to-end encrypted. Wala kaming access dito.
+    </p>
+    <p>
+      Sa Android, kung naka-on ang backup ng iyong device, nagtatago ang backup service ng Google ng kopya ng mga setting ng app sa iyong Google Account, kasama ang mga detalye ng kumpanya na ilalagay mo (pangalan, telepono, email, website, at huling pahina ng iyong report). Hindi kasama sa backup na iyon ang iyong mga litrato, video clip, job, logo, at lagda, at hindi kailanman umaalis sa device ang signing key. Wala rin kaming access sa backup na iyon.
     </p>
 
     <h2>4. Analytics &amp; Crash Reporting</h2>
@@ -2137,12 +2197,12 @@
       <li>Mga kaganapan ng app-usage at feature-interaction (halimbawa, na may na-export na report)</li>
       <li>Mga crash log at error diagnostic</li>
       <li>Pangkalahatang impormasyon ng device at software (modelo ng device, bersyon ng operating-system, bersyon ng app, wika, at rehiyon)</li>
-      <li>Mga random na nalikhang identifier: ang Firebase app-instance identifier, isang identifier na nililikha ng SiteProof sa unang paglulunsad upang masubaybayan ang paggamit ng app sa iba't ibang session, at ang Identifier for Vendor (IDFV)</li>
+      <li>Mga random na nalikhang identifier: ang Firebase app-instance identifier, isang identifier na nililikha ng SiteProof sa unang paglulunsad upang masubaybayan ang paggamit ng app sa iba't ibang session, at, sa iPhone at iPad, ang Identifier for Vendor (IDFV)</li>
     </ul>
     <p>
       <strong>Hindi namin kailanman</strong> kinakalap ang iyong mga litrato, detalye ng job, tala, impormasyon ng kliyente, mga lagda,
       o tumpak na lokasyon sa pamamagitan ng analytics. Ang data na ito ay ginagamit lamang upang mapabuti ang app at
-      <strong>hindi</strong> ginagamit para sa advertising; hindi namin kinakalap ang advertising identifier (IDFA).
+      <strong>hindi</strong> ginagamit para sa advertising; hindi namin kinakalap ang advertising identifier (ang IDFA sa iPhone at iPad, o ang advertising ID sa Android).
     </p>
     <p><strong>Ang iyong kontrol sa analytics at crash reporting:</strong></p>
     <ul>
@@ -2165,8 +2225,8 @@
       <li>Awtomatikong ipuno ang mga address</li>
     </ul>
     <p>
-      Upang gawing street address ang isang lokasyon, ipinapadala ng SiteProof ang mga coordinate sa geocoding service ng
-      Apple, na bahagi ng iOS; ang paghawak ng Apple sa kahilingang iyon ay saklaw ng Patakaran sa Privacy ng Apple. Maliban
+      Upang gawing street address ang isang lokasyon, ipinapadala ng SiteProof ang mga coordinate sa geocoding service na built-in sa iyong device: sa iPhone at iPad, ang sa
+      Apple, na bahagi ng iOS; sa Android, ang ibinibigay ng iyong device, karaniwan ay sa Google. Ang paghawak ng kumpanyang iyon sa kahilingan ay saklaw ng sarili nitong patakaran sa privacy. Maliban
       dito, hindi ipinapadala o iniimbak ng SiteProof ang iyong lokasyon sa labas ng iyong device, at hindi kailanman
       isinasama ang lokasyon sa analytics.
       Maaari mong i-off ang location tagging sa app (<strong>Mga setting &rarr; Awtomatikong GPS tagging</strong>)
@@ -2181,10 +2241,10 @@
       <li>Kumuha ng mga litrato bago at pagkatapos at mag-record ng mga video clip</li>
       <li>Mag-record ng tunog kasama ng iyong mga video clip &mdash; ginagamit lamang ang mikropono habang nagre-record ka ng clip, at maaari kang mag-record nang walang tunog o tanggihan ang access sa mikropono</li>
       <li>Mag-import ng mga litrato at video na pipiliin mo, gaya ng isang litrato bago o pagkatapos, isang video clip, isang cover photo ng report, o ang logo ng iyong kumpanya &mdash; ibinabahagi lamang ng system photo picker ang mga item na pinili mo</li>
-      <li>I-save ang mga nalikhang larawan at video sa iyong photo library (pahintulot lamang na magdagdag ng mga litrato ang kailangan nito)</li>
+      <li>I-save ang mga nalikhang larawan at video sa iyong photo library (sa iPhone at iPad, pahintulot lamang na magdagdag ng mga litrato ang kailangan nito; sa Android, tanging ang mga bersyon 8 at 9 ang humihingi ng access sa storage, at kapag nagse-save ka lamang)</li>
     </ul>
     <p>
-      Ang mga PDF report at evidence package ay sine-save sa Files app o ibinabahagi lamang kapag pinili mo.
+      Ang mga PDF report at evidence package ay sine-save (sa Files app sa iPhone at iPad, o sa folder na pipiliin mo sa Android) o ibinabahagi lamang kapag pinili mo.
       Ang lahat ng litrato, video, at recording ay nananatili sa iyong device maliban kung piliin mong ibahagi ang mga ito.
     </p>
 
@@ -2194,18 +2254,18 @@
     </p>
     <ul>
       <li>Pinoproseso ang mga litrato at video clip gamit ang mga cryptographic hash function (SHA-256) upang lumikha ng mga tamper-evident na fingerprint</li>
-      <li>Ginagawa ang mga HMAC signature gamit ang key na nilikha sa iyong device at ligtas na naka-imbak sa iOS Keychain</li>
+      <li>Ginagawa ang mga HMAC signature gamit ang key na nilikha sa iyong device at ligtas na naka-imbak sa iOS Keychain sa iPhone at iPad, o sa Android Keystore sa Android</li>
       <li>Sine-seal ng client sign-off ang mga fingerprint ng bawat litrato at video clip sa trabaho</li>
       <li>Lahat ng verification data ay naka-imbak nang lokal sa iyong device</li>
     </ul>
     <p>
-      Ang prosesong ito ay isinasagawa nang buo sa device. Ang cryptographic key ay hindi kailanman ipinapadala sa amin o sa anumang serbisyo namin. Kung gumagamit ka ng iCloud Keychain, nagtatago rin ang iOS ng kopya ng key doon, upang ang mga signature na ginawa sa isang device ay ma-check pa rin pagkatapos mong lumipat sa bago. Ang kopyang iyon ay end-to-end encrypted ng Apple at available lamang sa mga device na naka-sign in sa iyong Apple Account.
+      Ang prosesong ito ay isinasagawa nang buo sa device. Ang cryptographic key ay hindi kailanman ipinapadala sa amin o sa anumang serbisyo namin. Kung gumagamit ka ng iCloud Keychain, nagtatago rin ang iOS ng kopya ng key doon, upang ang mga signature na ginawa sa isang device ay ma-check pa rin pagkatapos mong lumipat sa bago. Ang kopyang iyon ay end-to-end encrypted ng Apple at available lamang sa mga device na naka-sign in sa iyong Apple Account. Sa Android, hindi kailanman umaalis sa device ang key: hindi ito kinokopya sa anumang cloud service o backup.
     </p>
 
     <h2>8. Mga In-App Purchase</h2>
     <p>
       Nag-aalok ang SiteProof ng isang beses na pagbili upang i-unlock ang mga feature ng Pro.
-      Ang mga bayad ay ligtas na pinoproseso ng Apple sa pamamagitan ng App Store.
+      Ang mga bayad ay ligtas na pinoproseso ng Apple sa pamamagitan ng App Store sa iPhone at iPad, at ng Google sa pamamagitan ng Google Play sa Android.
       Walang access ang SiteProof sa iyong impormasyon ng pagbabayad.
     </p>
 
@@ -2214,7 +2274,7 @@
       Hindi ibinebenta ng SiteProof ang iyong data. Maliban sa analytics at crash-reporting
       data na inilarawan sa Seksyon 4 (pinoproseso ng Google upang tulungan kaming mapabuti ang app), hindi
       ipinapadala ng SiteProof ang iyong data sa mga third party. Ang iyong nilalaman ay ibinabahagi lamang kapag tahasan mong
-      pinili na mag-export o magpadala ng mga file (hal., sa pamamagitan ng email, AirDrop, o iba pang app).
+      pinili na mag-export o magpadala ng mga file (hal., sa pamamagitan ng email, AirDrop, Quick Share, o iba pang app).
     </p>
 
     <h2>10. Pagtanggal ng Data</h2>
@@ -2227,8 +2287,8 @@
     </ul>
     <p>
       Ang pagtanggal ng app ay nag-aalis ng mga litrato, mga job, at iba pang data na iniimbak nito sa iyong device.
-      Maaaring panatilihin ng iOS ang cryptographic signing key ng app sa Keychain matapos matanggal ang app;
-      walang personal na impormasyon ang key, hindi ito kailanman ipinapadala sa amin, at muli itong gagamitin kung i-install mo muli ang SiteProof. Kung gumagamit ka ng iCloud Keychain, may kopya rin ng key na itinatago roon (Seksyon 7).
+      Sa iPhone at iPad, maaaring panatilihin ng iOS ang cryptographic signing key ng app sa Keychain matapos matanggal ang app;
+      walang personal na impormasyon ang key, hindi ito kailanman ipinapadala sa amin, at muli itong gagamitin kung i-install mo muli ang SiteProof. Kung gumagamit ka ng iCloud Keychain, may kopya rin ng key na itinatago roon (Seksyon 7). Sa Android, ang pag-alis ng app ay nagtatanggal din ng signing key nito; maaaring manatili ang kopya ng mga setting ng app sa backup ng iyong Google Account (Seksyon 3), na mapapamahalaan mo sa mga setting ng backup ng iyong device.
     </p>
     <p>
       Ang analytics at crash data na naipadala na (Seksyon 4) ay pinapanatili ng Google alinsunod sa mga setting ng data
@@ -2306,10 +2366,10 @@
     <!-- ============================================================ -->
     <div id="th">
     <h2 style="font-size: 1.4em; color: #2563eb;">ไทย</h2>
-    <p class="effective-date"><strong>อัปเดตล่าสุด:</strong> พฤศจิกายน 2026</p>
+    <p class="effective-date"><strong>อัปเดตล่าสุด:</strong> ธันวาคม 2026</p>
 
     <p>
-      SiteProof ("แอป") ได้รับการออกแบบมาเพื่อเคารพความเป็นส่วนตัวของคุณ
+      SiteProof ("แอป") สำหรับ iPhone, iPad และ Android ได้รับการออกแบบมาเพื่อเคารพความเป็นส่วนตัวของคุณ
       นโยบายความเป็นส่วนตัวนี้อธิบายว่ามีการเก็บรวบรวมข้อมูลใดบ้างและนำไปใช้อย่างไร
     </p>
 
@@ -2343,7 +2403,12 @@
       แอปไม่ได้ดำเนินการเซิร์ฟเวอร์เบื้องหลังหรือฐานข้อมูลระยะไกลใด ๆ
     </p>
     <p>
-      ข้อยกเว้นเพียงอย่างเดียวคือคีย์เชิงรหัสลับสำหรับการลงนามที่อธิบายไว้ในส่วนที่ 7 หากคุณใช้พวงกุญแจ iCloud iOS จะเก็บสำเนาของคีย์นั้นไว้ที่นั่นด้วย พวงกุญแจ iCloud เป็นบริการของ Apple ที่ผูกกับบัญชี Apple ของคุณเอง และเข้ารหัสแบบ end-to-end เราไม่สามารถเข้าถึงได้
+      มีข้อยกเว้นสองข้อ ซึ่งทั้งสองข้อเก็บไว้โดย Apple หรือ Google ภายใต้บัญชีของคุณเอง ไม่ใช่โดยเรา
+      บน iPhone และ iPad หากคุณใช้พวงกุญแจ iCloud iOS จะเก็บสำเนาของคีย์เชิงรหัสลับสำหรับการลงนามที่อธิบายไว้ในส่วนที่ 7 ไว้ที่นั่นด้วย พวงกุญแจ iCloud เป็นบริการของ Apple ที่ผูกกับบัญชี Apple ของคุณเอง และเข้ารหัสแบบ end-to-end เราไม่สามารถเข้าถึงได้
+    </p>
+    <p>
+      บน Android หากเปิดการสำรองข้อมูลของอุปกรณ์ไว้ บริการสำรองข้อมูลของ Google จะเก็บสำเนาการตั้งค่าของแอปไว้ในบัญชี Google ของคุณ รวมถึงรายละเอียดบริษัทที่คุณกรอก
+      (ชื่อ โทรศัพท์ อีเมล เว็บไซต์ และปกหลังของรายงาน) ภาพถ่าย คลิปวิดีโอ งาน โลโก้ และลายเซ็นของคุณจะไม่รวมอยู่ในการสำรองข้อมูลนั้น และคีย์เชิงรหัสลับสำหรับการลงนามจะไม่ออกจากอุปกรณ์เลย เราไม่สามารถเข้าถึงข้อมูลสำรองนั้นได้เช่นกัน
     </p>
 
     <h2>4. การวิเคราะห์ข้อมูล &amp; การรายงานข้อขัดข้อง</h2>
@@ -2357,12 +2422,12 @@
       <li>เหตุการณ์การใช้งานแอปและการโต้ตอบกับฟีเจอร์ (ตัวอย่างเช่น มีการส่งออกรายงาน)</li>
       <li>บันทึกข้อขัดข้องและการวินิจฉัยข้อผิดพลาด</li>
       <li>ข้อมูลทั่วไปของอุปกรณ์และซอฟต์แวร์ (รุ่นอุปกรณ์ เวอร์ชันระบบปฏิบัติการ เวอร์ชันแอป ภาษา และภูมิภาค)</li>
-      <li>ตัวระบุที่สร้างขึ้นแบบสุ่ม ได้แก่ ตัวระบุอินสแตนซ์ของแอปจาก Firebase, ตัวระบุที่ SiteProof สร้างขึ้นเมื่อเปิดแอปครั้งแรกเพื่อติดตามการใช้งานแอปข้ามเซสชัน และ Identifier for Vendor (IDFV)</li>
+      <li>ตัวระบุที่สร้างขึ้นแบบสุ่ม ได้แก่ ตัวระบุอินสแตนซ์ของแอปจาก Firebase, ตัวระบุที่ SiteProof สร้างขึ้นเมื่อเปิดแอปครั้งแรกเพื่อติดตามการใช้งานแอปข้ามเซสชัน และ (บน iPhone และ iPad) Identifier for Vendor (IDFV)</li>
     </ul>
     <p>
       เรา<strong>ไม่เคย</strong>เก็บภาพถ่าย รายละเอียดงาน บันทึก ข้อมูลลูกค้า ลายเซ็น
       หรือตำแหน่งที่แม่นยำของคุณผ่านการวิเคราะห์ข้อมูล ข้อมูลนี้ใช้เพื่อปรับปรุงแอปเท่านั้น และ
-      <strong>ไม่</strong>ถูกนำไปใช้เพื่อการโฆษณา เราไม่เก็บตัวระบุเพื่อการโฆษณา (IDFA)
+      <strong>ไม่</strong>ถูกนำไปใช้เพื่อการโฆษณา เราไม่เก็บตัวระบุเพื่อการโฆษณา (IDFA บน iPhone และ iPad หรือ advertising ID บน Android)
     </p>
     <p><strong>การควบคุมของคุณเหนือการวิเคราะห์ข้อมูลและการรายงานข้อขัดข้อง:</strong></p>
     <ul>
@@ -2385,8 +2450,8 @@
       <li>กรอกที่อยู่โดยอัตโนมัติ</li>
     </ul>
     <p>
-      เพื่อแปลงตำแหน่งเป็นที่อยู่ SiteProof จะส่งพิกัดไปยังบริการ geocoding ของ Apple ซึ่งเป็นส่วนหนึ่งของ iOS
-      ทั้งนี้ การจัดการคำขอดังกล่าวของ Apple อยู่ภายใต้นโยบายความเป็นส่วนตัวของ Apple
+      เพื่อแปลงตำแหน่งเป็นที่อยู่ SiteProof จะส่งพิกัดไปยังบริการ geocoding ที่มีอยู่ในอุปกรณ์ของคุณ ได้แก่ บริการของ Apple ซึ่งเป็นส่วนหนึ่งของ iOS บน iPhone และ iPad หรือบริการที่อุปกรณ์ของคุณมีให้บน Android ซึ่งโดยปกติคือของ Google
+      ทั้งนี้ การจัดการคำขอดังกล่าวของบริษัทนั้นอยู่ภายใต้นโยบายความเป็นส่วนตัวของบริษัทนั้นเอง
       นอกเหนือจากนี้ SiteProof จะไม่ส่งหรือจัดเก็บตำแหน่งของคุณไว้ภายนอกอุปกรณ์ของคุณ และจะไม่รวมตำแหน่งไว้ในการวิเคราะห์ข้อมูลเลย
       คุณสามารถปิดการติดแท็กตำแหน่งได้ในแอป (<strong>การตั้งค่า &rarr; แท็ก GPS อัตโนมัติ</strong>)
       หรือปิดการเข้าถึงตำแหน่งได้ทุกเมื่อในการตั้งค่าอุปกรณ์ของคุณ
@@ -2400,10 +2465,10 @@
       <li>ถ่ายภาพก่อนและหลัง และบันทึกคลิปวิดีโอ</li>
       <li>บันทึกเสียงพร้อมกับคลิปวิดีโอของคุณ &mdash; ไมโครโฟนจะถูกใช้เฉพาะขณะที่คุณบันทึกคลิป และคุณสามารถบันทึกโดยไม่มีเสียงหรือปฏิเสธการเข้าถึงไมโครโฟนได้</li>
       <li>นำเข้าภาพและวิดีโอที่คุณเลือก เช่น ภาพก่อนหรือหลัง คลิปวิดีโอ รูปภาพหน้าปกรายงาน หรือโลโก้บริษัทของคุณ &mdash; หน้าต่างเลือกรูปภาพของระบบจะแชร์เฉพาะรายการที่คุณเลือกเท่านั้น</li>
-      <li>บันทึกภาพและวิดีโอที่สร้างขึ้นลงในคลังภาพของคุณ (การดำเนินการนี้ต้องใช้เพียงสิทธิ์ในการเพิ่มรูปภาพเท่านั้น)</li>
+      <li>บันทึกภาพและวิดีโอที่สร้างขึ้นลงในคลังภาพของคุณ (บน iPhone และ iPad การดำเนินการนี้ต้องใช้เพียงสิทธิ์ในการเพิ่มรูปภาพเท่านั้น ส่วนบน Android จะมีเพียงเวอร์ชัน 8 และ 9 เท่านั้นที่ขอสิทธิ์เข้าถึงพื้นที่จัดเก็บ และจะขอเฉพาะตอนที่คุณบันทึก)</li>
     </ul>
     <p>
-      รายงาน PDF และชุดหลักฐานจะถูกบันทึกลงในแอปไฟล์หรือแชร์ก็ต่อเมื่อคุณเลือกเท่านั้น
+      รายงาน PDF และชุดหลักฐานจะถูกบันทึก (ลงในแอปไฟล์บน iPhone และ iPad หรือลงในโฟลเดอร์ที่คุณเลือกบน Android) หรือแชร์ก็ต่อเมื่อคุณเลือกเท่านั้น
       ภาพถ่าย วิดีโอ และการบันทึกทั้งหมดจะยังคงอยู่บนอุปกรณ์ของคุณ เว้นแต่คุณจะเลือกแชร์
     </p>
 
@@ -2413,18 +2478,18 @@
     </p>
     <ul>
       <li>ภาพถ่ายและคลิปวิดีโอจะถูกประมวลผลโดยใช้ฟังก์ชันแฮชเชิงรหัสลับ (SHA-256) เพื่อสร้างลายนิ้วมือที่ตรวจพบการดัดแปลงได้</li>
-      <li>ลายเซ็น HMAC ถูกสร้างขึ้นโดยใช้คีย์ที่สร้างขึ้นบนอุปกรณ์ของคุณและจัดเก็บอย่างปลอดภัยใน iOS Keychain (พวงกุญแจ iOS)</li>
+      <li>ลายเซ็น HMAC ถูกสร้างขึ้นโดยใช้คีย์ที่สร้างขึ้นบนอุปกรณ์ของคุณและจัดเก็บอย่างปลอดภัยใน iOS Keychain (พวงกุญแจ iOS) บน iPhone และ iPad หรือใน Android Keystore บน Android</li>
       <li>การลงนามรับรองของลูกค้าจะผนึกลายนิ้วมือดิจิทัลของภาพและคลิปวิดีโอทุกรายการในงาน</li>
       <li>ข้อมูลการตรวจสอบทั้งหมดจะถูกจัดเก็บไว้ภายในอุปกรณ์ของคุณ</li>
     </ul>
     <p>
-      กระบวนการนี้ดำเนินการบนอุปกรณ์ทั้งหมด คีย์เชิงรหัสลับจะไม่ถูกส่งถึงเราหรือบริการใด ๆ ของเรา หากคุณใช้พวงกุญแจ iCloud iOS จะเก็บสำเนาของคีย์ไว้ที่นั่นด้วย เพื่อให้ลายเซ็นที่สร้างบนอุปกรณ์หนึ่งยังคงตรวจสอบได้หลังจากที่คุณย้ายไปใช้อุปกรณ์เครื่องใหม่ สำเนานั้นได้รับการเข้ารหัสแบบ end-to-end โดย Apple และใช้ได้เฉพาะบนอุปกรณ์ที่ลงชื่อเข้าใช้บัญชี Apple ของคุณ
+      กระบวนการนี้ดำเนินการบนอุปกรณ์ทั้งหมด คีย์เชิงรหัสลับจะไม่ถูกส่งถึงเราหรือบริการใด ๆ ของเรา หากคุณใช้พวงกุญแจ iCloud iOS จะเก็บสำเนาของคีย์ไว้ที่นั่นด้วย เพื่อให้ลายเซ็นที่สร้างบนอุปกรณ์หนึ่งยังคงตรวจสอบได้หลังจากที่คุณย้ายไปใช้อุปกรณ์เครื่องใหม่ สำเนานั้นได้รับการเข้ารหัสแบบ end-to-end โดย Apple และใช้ได้เฉพาะบนอุปกรณ์ที่ลงชื่อเข้าใช้บัญชี Apple ของคุณ บน Android คีย์จะไม่ออกจากอุปกรณ์เลย และจะไม่ถูกคัดลอกไปยังบริการคลาวด์หรือข้อมูลสำรองใด ๆ
     </p>
 
     <h2>8. การซื้อภายในแอป</h2>
     <p>
       SiteProof เสนอการซื้อแบบครั้งเดียวเพื่อปลดล็อกฟีเจอร์ Pro
-      การชำระเงินดำเนินการอย่างปลอดภัยโดย Apple ผ่าน App Store
+      การชำระเงินดำเนินการอย่างปลอดภัยโดย Apple ผ่าน App Store บน iPhone และ iPad และโดย Google ผ่าน Google Play บน Android
       SiteProof ไม่มีสิทธิ์เข้าถึงข้อมูลการชำระเงินของคุณ
     </p>
 
@@ -2433,7 +2498,7 @@
       SiteProof ไม่ขายข้อมูลของคุณ นอกเหนือจากข้อมูลการวิเคราะห์และการรายงานข้อขัดข้อง
       ที่อธิบายไว้ในส่วนที่ 4 (ประมวลผลโดย Google เพื่อช่วยให้เราปรับปรุงแอป) SiteProof
       จะไม่ส่งข้อมูลของคุณไปยังบุคคลที่สาม เนื้อหาของคุณจะถูกแบ่งปันก็ต่อเมื่อคุณเลือก
-      ที่จะส่งออกหรือส่งไฟล์อย่างชัดเจนเท่านั้น (เช่น ผ่านอีเมล AirDrop หรือแอปอื่น ๆ)
+      ที่จะส่งออกหรือส่งไฟล์อย่างชัดเจนเท่านั้น (เช่น ผ่านอีเมล AirDrop, Quick Share หรือแอปอื่น ๆ)
     </p>
 
     <h2>10. การลบข้อมูล</h2>
@@ -2446,8 +2511,8 @@
     </ul>
     <p>
       การลบแอปจะลบภาพถ่าย งาน และข้อมูลอื่น ๆ ที่แอปจัดเก็บไว้บนอุปกรณ์ของคุณ
-      iOS อาจยังคงเก็บคีย์เชิงรหัสลับสำหรับการลงนามของแอปไว้ใน Keychain หลังจากที่ลบแอปแล้ว
-      คีย์ดังกล่าวไม่มีข้อมูลส่วนบุคคล จะไม่ถูกส่งถึงเรา และจะถูกนำกลับมาใช้อีกครั้งหากคุณติดตั้ง SiteProof ใหม่ หากคุณใช้พวงกุญแจ iCloud จะมีสำเนาของคีย์เก็บไว้ที่นั่นด้วย (ส่วนที่ 7)
+      บน iPhone และ iPad iOS อาจยังคงเก็บคีย์เชิงรหัสลับสำหรับการลงนามของแอปไว้ใน Keychain หลังจากที่ลบแอปแล้ว
+      คีย์ดังกล่าวไม่มีข้อมูลส่วนบุคคล จะไม่ถูกส่งถึงเรา และจะถูกนำกลับมาใช้อีกครั้งหากคุณติดตั้ง SiteProof ใหม่ หากคุณใช้พวงกุญแจ iCloud จะมีสำเนาของคีย์เก็บไว้ที่นั่นด้วย (ส่วนที่ 7) บน Android การลบแอปจะลบคีย์เชิงรหัสลับสำหรับการลงนามของแอปด้วย สำเนาการตั้งค่าของแอปอาจยังคงอยู่ในข้อมูลสำรองของบัญชี Google ของคุณ (ส่วนที่ 3) ซึ่งคุณสามารถจัดการได้ในการตั้งค่าการสำรองข้อมูลของอุปกรณ์
     </p>
     <p>
       ข้อมูลการวิเคราะห์และข้อมูลข้อขัดข้องที่ส่งไปแล้ว (ส่วนที่ 4) จะถูกเก็บรักษาโดย Google ตามการตั้งค่าการเก็บรักษาข้อมูลของ Firebase
